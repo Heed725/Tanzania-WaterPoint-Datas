@@ -1,0 +1,722 @@
+row_id,flags,source_lat_deg,source_lon_deg,checked_lat_deg,checked_lon_deg,source_region,source_district,wpdx_country,wpdx_region,wpdx_district,output_region,output_district
+12890,swapped_lat_lon;region_differs_from_wpdx;district_label_differs_from_wpdx,37.979311,-7.225097,-7.225097,37.979311,Morogoro,Mvuha,Spain,Andalucía,Huelva,Morogoro,Morogoro
+12171,swapped_lat_lon;region_differs_from_wpdx;district_label_differs_from_wpdx,37.97325,-7.225853,-7.225853,37.97325,Morogoro,Mvuha,Spain,Andalucía,Huelva,Morogoro,Morogoro
+12159,swapped_lat_lon;region_differs_from_wpdx;district_label_differs_from_wpdx,37.957028,-7.227481,-7.227481,37.957028,Morogoro,Mvuha,Spain,Andalucía,Huelva,Morogoro,Morogoro
+15058,swapped_lat_lon;region_differs_from_wpdx;district_label_differs_from_wpdx,37.985769,-7.229011,-7.229011,37.985769,Morogoro,Mvuha,Spain,Andalucía,Huelva,Morogoro,Morogoro
+22683,district_label_differs_from_wpdx,-4.97388889,35.21611111,-4.97388889,35.21611111,Singida,,Tanzania,Singida,Singida Rural,Singida,Singida
+22681,district_label_differs_from_wpdx,-6.2366,35.8391,-6.2366,35.8391,Dodoma,,Tanzania,Dodoma,Dodoma Urban,Dodoma,Dodoma
+22670,district_label_differs_from_wpdx,-4.64923429,35.03556183,-4.64923429,35.03556183,Singida,,Tanzania,Singida,Singida Rural,Singida,Singida
+22669,district_label_differs_from_wpdx,-4.60404,34.9888,-4.60404,34.9888,Singida,,Tanzania,Singida,Singida Rural,Singida,Singida
+22682,district_label_differs_from_wpdx,-6.25305556,35.8611,-6.25305556,35.8611,Dodoma,,Tanzania,Dodoma,Dodoma Urban,Dodoma,Dodoma
+22673,district_label_differs_from_wpdx,-4.67137622,35.10617712,-4.67137622,35.10617712,Singida,,Tanzania,Singida,Singida Rural,Singida,Singida
+22674,district_label_differs_from_wpdx,-4.64081179,34.96271025,-4.64081179,34.96271025,Singida,,Tanzania,Singida,Singida Rural,Singida,Singida
+22671,district_label_differs_from_wpdx,-4.7637,35.0747,-4.7637,35.0747,Singida,,Tanzania,Singida,Singida Rural,Singida,Singida
+167382,district_label_differs_from_wpdx,-4.810397647,29.73364892,-4.810397647,29.73364892,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+168846,district_label_differs_from_wpdx,-4.818653285,29.721635192,-4.818653285,29.721635192,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+169799,district_label_differs_from_wpdx,-4.683215052,29.764339268,-4.683215052,29.764339268,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+168864,district_label_differs_from_wpdx,-4.809428007,29.726156615,-4.809428007,29.726156615,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+167052,district_label_differs_from_wpdx,-4.803046548,29.732961967,-4.803046548,29.732961967,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+169096,district_label_differs_from_wpdx,-4.663087962,29.766293604,-4.663087962,29.766293604,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+167412,district_label_differs_from_wpdx,-4.813761332,29.73430066,-4.813761332,29.73430066,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+167397,district_label_differs_from_wpdx,-4.811238198,29.737057334,-4.811238198,29.737057334,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+169267,district_label_differs_from_wpdx,-4.653934102,29.767566517,-4.653934102,29.767566517,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+167687,district_label_differs_from_wpdx,-4.825334695,29.728345914,-4.825334695,29.728345914,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+166442,district_label_differs_from_wpdx,-4.815216376,29.73094895,-4.815216376,29.73094895,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+166457,district_label_differs_from_wpdx,-4.80653049,29.733546698,-4.80653049,29.733546698,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+168851,district_label_differs_from_wpdx,-4.81107445,29.728445391,-4.81107445,29.728445391,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+166872,district_label_differs_from_wpdx,-4.807050737,29.733801942,-4.807050737,29.733801942,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+169706,district_label_differs_from_wpdx,-4.67226463,29.764977864,-4.67226463,29.764977864,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+166947,district_label_differs_from_wpdx,-4.804485264,29.734018062,-4.804485264,29.734018062,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+167062,district_label_differs_from_wpdx,-4.806007866,29.732006181,-4.806007866,29.732006181,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+169254,district_label_differs_from_wpdx,-4.647738332,29.769928289,-4.647738332,29.769928289,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+169914,region_only_no_district_match,-5.978428217,29.849866167,-5.978428217,29.849866167,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+169501,district_label_differs_from_wpdx,-4.656819655,29.764946283,-4.656819655,29.764946283,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+167262,district_label_differs_from_wpdx,-4.804895929,29.73563861,-4.804895929,29.73563861,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+168834,district_label_differs_from_wpdx,-4.819222934,29.726065859,-4.819222934,29.726065859,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+169507,district_label_differs_from_wpdx,-4.662804015,29.760251301,-4.662804015,29.760251301,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+167417,district_label_differs_from_wpdx,-4.819487734,29.730408742,-4.819487734,29.730408742,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+169756,district_label_differs_from_wpdx,-4.69010391,29.764410443,-4.69010391,29.764410443,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+168817,district_label_differs_from_wpdx,-4.821067594,29.727617541,-4.821067594,29.727617541,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+168870,district_label_differs_from_wpdx,-4.807075809,29.728089885,-4.807075809,29.728089885,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+167267,district_label_differs_from_wpdx,-4.804818601,29.735549538,-4.804818601,29.735549538,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+167402,district_label_differs_from_wpdx,-4.811694581,29.735005751,-4.811694581,29.735005751,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+169869,district_label_differs_from_wpdx,-4.837931366,29.612478693,-4.837931366,29.612478693,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+168858,district_label_differs_from_wpdx,-4.811976766,29.726434962,-4.811976766,29.726434962,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+169965,region_only_no_district_match,-6.018468339,29.746115763,-6.018468339,29.746115763,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+169813,district_label_differs_from_wpdx,-4.681096957,29.767709413,-4.681096957,29.767709413,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+169848,district_label_differs_from_wpdx,-4.838414451,29.615241322,-4.838414451,29.615241322,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+169958,region_only_no_district_match,-5.998790287,29.781089384,-5.998790287,29.781089384,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+169841,district_label_differs_from_wpdx,-4.664641593,29.771652073,-4.664641593,29.771652073,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+169901,district_label_differs_from_wpdx,-4.837693087,29.611904895,-4.837693087,29.611904895,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+169820,district_label_differs_from_wpdx,-4.679362579,29.767888901,-4.679362579,29.767888901,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+169862,district_label_differs_from_wpdx,-4.838190353,29.614395613,-4.838190353,29.614395613,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+169519,district_label_differs_from_wpdx,-4.66934984,29.76381529,-4.66934984,29.76381529,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+169834,district_label_differs_from_wpdx,-4.668009121,29.772456851,-4.668009121,29.772456851,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+167117,district_label_differs_from_wpdx,-4.797688394,29.744564812,-4.797688394,29.744564812,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+168840,district_label_differs_from_wpdx,-4.819721072,29.723561148,-4.819721072,29.723561148,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+169749,district_label_differs_from_wpdx,-4.675066872,29.766355852,-4.675066872,29.766355852,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+169827,district_label_differs_from_wpdx,-4.67422383,29.770576303,-4.67422383,29.770576303,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+167132,district_label_differs_from_wpdx,-4.801532449,29.739225284,-4.801532449,29.739225284,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+169876,district_label_differs_from_wpdx,-4.838279815,29.612753439,-4.838279815,29.612753439,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+169175,district_label_differs_from_wpdx,-4.659044837,29.772873296,-4.659044837,29.772873296,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+167257,district_label_differs_from_wpdx,-4.802328552,29.734804516,-4.802328552,29.734804516,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+169513,district_label_differs_from_wpdx,-4.663851292,29.758737514,-4.663851292,29.758737514,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+168876,district_label_differs_from_wpdx,-4.807491953,29.730447789,-4.807491953,29.730447789,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+169855,district_label_differs_from_wpdx,-4.838419043,29.615217495,-4.838419043,29.615217495,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+167057,district_label_differs_from_wpdx,-4.80437496,29.732645773,-4.80437496,29.732645773,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+169806,district_label_differs_from_wpdx,-4.68696299,29.77034911,-4.68696299,29.77034911,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174368,district_label_differs_from_wpdx,-4.543556975,29.748147474,-4.543556975,29.748147474,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174121,district_label_differs_from_wpdx,-4.64491814,29.750620457,-4.64491814,29.750620457,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174798,district_label_differs_from_wpdx,-4.758193799,29.739163966,-4.758193799,29.739163966,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174285,district_label_differs_from_wpdx,-4.879507185,29.828815842,-4.879507185,29.828815842,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174813,district_label_differs_from_wpdx,-4.745186479,29.728855039,-4.745186479,29.728855039,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174105,district_label_differs_from_wpdx,-4.623592036,29.744845173,-4.623592036,29.744845173,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173841,district_label_differs_from_wpdx,-4.699014893,29.6885699,-4.699014893,29.6885699,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174845,district_label_differs_from_wpdx,-4.811635141,29.73131001,-4.811635141,29.73131001,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174666,district_label_differs_from_wpdx,-4.881216325,29.739605507,-4.881216325,29.739605507,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+173955,district_label_differs_from_wpdx,-4.790766035,29.648259541,-4.790766035,29.648259541,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173823,district_label_differs_from_wpdx,-4.715892504,29.670707819,-4.715892504,29.670707819,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174713,district_label_differs_from_wpdx,-4.900697054,29.742348225,-4.900697054,29.742348225,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174322,district_label_differs_from_wpdx,-4.849163602,29.898479503,-4.849163602,29.898479503,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174385,district_label_differs_from_wpdx,-4.597677456,29.646381928,-4.597677456,29.646381928,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174104,district_label_differs_from_wpdx,-4.628487026,29.741252844,-4.628487026,29.741252844,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174369,district_label_differs_from_wpdx,-4.546119229,29.749431626,-4.546119229,29.749431626,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174791,district_label_differs_from_wpdx,-4.721147197,29.731296032,-4.721147197,29.731296032,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173994,district_label_differs_from_wpdx,-4.764587093,29.638939752,-4.764587093,29.638939752,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174559,district_label_differs_from_wpdx,-4.982910275,29.780129672,-4.982910275,29.780129672,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174438,district_label_differs_from_wpdx,-4.829555542,29.658030018,-4.829555542,29.658030018,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173944,district_label_differs_from_wpdx,-4.796169305,29.647046827,-4.796169305,29.647046827,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174417,district_label_differs_from_wpdx,-4.623640123,29.642065638,-4.623640123,29.642065638,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174031,district_label_differs_from_wpdx,-4.802308005,29.607984722,-4.802308005,29.607984722,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173957,district_label_differs_from_wpdx,-4.78317466,29.646367962,-4.78317466,29.646367962,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173828,district_label_differs_from_wpdx,-4.726872988,29.671041485,-4.726872988,29.671041485,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174676,district_label_differs_from_wpdx,-4.888844129,29.744486397,-4.888844129,29.744486397,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+173884,district_label_differs_from_wpdx,-4.694836446,29.710992001,-4.694836446,29.710992001,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174453,district_label_differs_from_wpdx,-4.821310251,29.6587811,-4.821310251,29.6587811,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174687,district_label_differs_from_wpdx,-4.898213748,29.73983325,-4.898213748,29.73983325,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+173999,district_label_differs_from_wpdx,-4.761273803,29.648657365,-4.761273803,29.648657365,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174058,district_label_differs_from_wpdx,-4.484627641,29.656742924,-4.484627641,29.656742924,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174481,district_label_differs_from_wpdx,-4.783637093,29.670021003,-4.783637093,29.670021003,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174766,district_label_differs_from_wpdx,-4.731048086,29.745263151,-4.731048086,29.745263151,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174544,district_label_differs_from_wpdx,-4.957626566,29.768922984,-4.957626566,29.768922984,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174470,district_label_differs_from_wpdx,-4.795096286,29.6673478,-4.795096286,29.6673478,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174549,district_label_differs_from_wpdx,-4.988081383,29.788455208,-4.988081383,29.788455208,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174681,district_label_differs_from_wpdx,-4.897433372,29.740836146,-4.897433372,29.740836146,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+173855,district_label_differs_from_wpdx,-4.7109555,29.676323602,-4.7109555,29.676323602,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174131,district_label_differs_from_wpdx,-4.609566385,29.729944344,-4.609566385,29.729944344,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173987,district_label_differs_from_wpdx,-4.767610344,29.649446586,-4.767610344,29.649446586,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174090,district_label_differs_from_wpdx,-4.641000277,29.755567385,-4.641000277,29.755567385,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174781,district_label_differs_from_wpdx,-4.732259368,29.740764193,-4.732259368,29.740764193,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174073,region_only_no_district_match,-4.504446254,29.653823553,-4.504446254,29.653823553,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174554,district_label_differs_from_wpdx,-4.988415154,29.786499237,-4.988415154,29.786499237,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+173861,district_label_differs_from_wpdx,-4.675718523,29.71798704,-4.675718523,29.71798704,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173860,district_label_differs_from_wpdx,-4.676822711,29.719372255,-4.676822711,29.719372255,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174786,district_label_differs_from_wpdx,-4.729743223,29.731956245,-4.729743223,29.731956245,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174009,district_label_differs_from_wpdx,-4.747519352,29.60234799,-4.747519352,29.60234799,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174026,district_label_differs_from_wpdx,-4.77837051,29.603530589,-4.77837051,29.603530589,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,Kigoma
+173976,district_label_differs_from_wpdx,-4.756827209,29.651831906,-4.756827209,29.651831906,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174273,district_label_differs_from_wpdx,-4.868579918,29.824128664,-4.868579918,29.824128664,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174751,district_label_differs_from_wpdx,-4.749000452,29.751091831,-4.749000452,29.751091831,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173948,district_label_differs_from_wpdx,-4.803154593,29.647685445,-4.803154593,29.647685445,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174709,district_label_differs_from_wpdx,-4.904051515,29.741028435,-4.904051515,29.741028435,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174290,district_label_differs_from_wpdx,-4.878351582,29.922530863,-4.878351582,29.922530863,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174803,district_label_differs_from_wpdx,-4.750677501,29.737800155,-4.750677501,29.737800155,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174736,district_label_differs_from_wpdx,-4.847926031,29.694689229,-4.847926031,29.694689229,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174818,district_label_differs_from_wpdx,-4.752554802,29.725610434,-4.752554802,29.725610434,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174389,district_label_differs_from_wpdx,-4.596179277,29.653725121,-4.596179277,29.653725121,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174421,district_label_differs_from_wpdx,-4.623732162,29.639894775,-4.623732162,29.639894775,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174539,district_label_differs_from_wpdx,-4.959126672,29.78118102,-4.959126672,29.78118102,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+173816,district_label_differs_from_wpdx,-4.723348704,29.663326059,-4.723348704,29.663326059,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174014,district_label_differs_from_wpdx,-4.749480887,29.603777341,-4.749480887,29.603777341,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174830,district_label_differs_from_wpdx,-4.786547889,29.726775622,-4.786547889,29.726775622,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174698,district_label_differs_from_wpdx,-4.909720948,29.73243894,-4.909720948,29.73243894,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174406,district_label_differs_from_wpdx,-4.625360534,29.641914962,-4.625360534,29.641914962,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174305,district_label_differs_from_wpdx,-4.878165354,29.917653649,-4.878165354,29.917653649,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174571,district_label_differs_from_wpdx,-4.989979821,29.761342361,-4.989979821,29.761342361,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+173880,district_label_differs_from_wpdx,-4.690818235,29.711660023,-4.690818235,29.711660023,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174672,district_label_differs_from_wpdx,-4.876370556,29.738730843,-4.876370556,29.738730843,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174374,district_label_differs_from_wpdx,-4.56623899,29.748138216,-4.56623899,29.748138216,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174477,district_label_differs_from_wpdx,-4.77999606,29.667979358,-4.77999606,29.667979358,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174719,district_label_differs_from_wpdx,-4.898483511,29.748079407,-4.898483511,29.748079407,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174258,district_label_differs_from_wpdx,-4.886616996,29.82092787,-4.886616996,29.82092787,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174317,district_label_differs_from_wpdx,-4.851839788,29.894060538,-4.851839788,29.894060538,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173893,district_label_differs_from_wpdx,-4.74240825,29.694981134,-4.74240825,29.694981134,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174449,district_label_differs_from_wpdx,-4.822109157,29.660968972,-4.822109157,29.660968972,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174361,district_label_differs_from_wpdx,-4.495756033,29.757278741,-4.495756033,29.757278741,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174835,district_label_differs_from_wpdx,-4.796982,29.732131008,-4.796982,29.732131008,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174041,excluded_no_tanzania_boundary_match,-4.445160654,29.661792235,-4.445160654,29.661792235,Kigoma,Kigoma rural,Burundi,Makamba,Lake Tanganyika,,
+174842,district_label_differs_from_wpdx,-4.808143147,29.732633637,-4.808143147,29.732633637,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173912,district_label_differs_from_wpdx,-4.757321441,29.679361087,-4.757321441,29.679361087,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174741,district_label_differs_from_wpdx,-4.839417736,29.691877841,-4.839417736,29.691877841,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174704,district_label_differs_from_wpdx,-4.893463552,29.743436392,-4.893463552,29.743436392,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174730,district_label_differs_from_wpdx,-4.90074226,29.745300988,-4.90074226,29.745300988,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174127,district_label_differs_from_wpdx,-4.633717835,29.756403232,-4.633717835,29.756403232,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173865,district_label_differs_from_wpdx,-4.68076061,29.720355084,-4.68076061,29.720355084,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174531,district_label_differs_from_wpdx,-4.96041834,29.765537231,-4.96041834,29.765537231,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174763,district_label_differs_from_wpdx,-4.733786573,29.744315318,-4.733786573,29.744315318,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174046,region_only_no_district_match,-4.452091784,29.659485282,-4.452091784,29.659485282,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174774,district_label_differs_from_wpdx,-4.726773659,29.735174941,-4.726773659,29.735174941,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174261,district_label_differs_from_wpdx,-4.890094777,29.816667688,-4.890094777,29.816667688,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173980,district_label_differs_from_wpdx,-4.765206452,29.654305654,-4.765206452,29.654305654,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174806,district_label_differs_from_wpdx,-4.753336737,29.741089457,-4.753336737,29.741089457,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174740,district_label_differs_from_wpdx,-4.837878266,29.69953964,-4.837878266,29.69953964,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174063,district_label_differs_from_wpdx,-4.489472491,29.657162995,-4.489472491,29.657162995,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174799,district_label_differs_from_wpdx,-4.751503824,29.734303632,-4.751503824,29.734303632,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174095,district_label_differs_from_wpdx,-4.621375571,29.757379299,-4.621375571,29.757379299,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174314,district_label_differs_from_wpdx,-4.854796513,29.899566332,-4.854796513,29.899566332,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174393,district_label_differs_from_wpdx,-4.599714887,29.646455173,-4.599714887,29.646455173,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174278,district_label_differs_from_wpdx,-4.87581572,29.823232454,-4.87581572,29.823232454,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173820,district_label_differs_from_wpdx,-4.723880279,29.666423209,-4.723880279,29.666423209,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174789,district_label_differs_from_wpdx,-4.724289933,29.731138565,-4.724289933,29.731138565,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174755,district_label_differs_from_wpdx,-4.746235909,29.745205143,-4.746235909,29.745205143,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173833,district_label_differs_from_wpdx,-4.720319454,29.67741485,-4.720319454,29.67741485,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174667,district_label_differs_from_wpdx,-4.881128252,29.73508947,-4.881128252,29.73508947,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174535,district_label_differs_from_wpdx,-4.962144852,29.773658254,-4.962144852,29.773658254,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174425,district_label_differs_from_wpdx,-4.620984472,29.639040677,-4.620984472,29.639040677,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174018,district_label_differs_from_wpdx,-4.754525691,29.608172502,-4.754525691,29.608172502,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174293,district_label_differs_from_wpdx,-4.884499465,29.927099063,-4.884499465,29.927099063,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174378,district_label_differs_from_wpdx,-4.548940649,29.755648408,-4.548940649,29.755648408,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174035,district_label_differs_from_wpdx,-4.810895951,29.610574911,-4.810895951,29.610574911,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174114,district_label_differs_from_wpdx,-4.643829652,29.746749552,-4.643829652,29.746749552,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174329,district_label_differs_from_wpdx,-4.853137508,29.900002784,-4.853137508,29.900002784,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174563,district_label_differs_from_wpdx,-4.989700417,29.783553776,-4.989700417,29.783553776,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174723,district_label_differs_from_wpdx,-4.900309829,29.747409835,-4.900309829,29.747409835,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174795,district_label_differs_from_wpdx,-4.754268931,29.732221875,-4.754268931,29.732221875,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173897,district_label_differs_from_wpdx,-4.741894295,29.691244082,-4.741894295,29.691244082,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174445,district_label_differs_from_wpdx,-4.826415252,29.658498848,-4.826415252,29.658498848,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174082,region_only_no_district_match,-4.518767882,29.654085593,-4.518767882,29.654085593,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174823,district_label_differs_from_wpdx,-4.767866851,29.717719956,-4.767866851,29.717719956,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174489,district_label_differs_from_wpdx,-4.770250728,29.669514852,-4.770250728,29.669514852,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174357,district_label_differs_from_wpdx,-4.490983946,29.749638277,-4.490983946,29.749638277,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173892,district_label_differs_from_wpdx,-4.751435787,29.69808038,-4.751435787,29.69808038,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174591,region_only_no_district_match,-5.328967122,29.791403264,-5.328967122,29.791403264,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174838,district_label_differs_from_wpdx,-4.800565064,29.73181637,-4.800565064,29.73181637,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174708,district_label_differs_from_wpdx,-4.904724614,29.738466737,-4.904724614,29.738466737,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+173951,district_label_differs_from_wpdx,-4.797445838,29.640377524,-4.797445838,29.640377524,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174400,region_only_no_district_match,-4.622111211,29.637629768,-4.622111211,29.637629768,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+173968,district_label_differs_from_wpdx,-4.794578659,29.651560727,-4.794578659,29.651560727,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174778,district_label_differs_from_wpdx,-4.728650245,29.740401597,-4.728650245,29.740401597,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174265,district_label_differs_from_wpdx,-4.877009195,29.81550741,-4.877009195,29.81550741,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174067,region_only_no_district_match,-4.494850458,29.655305774,-4.494850458,29.655305774,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+173852,district_label_differs_from_wpdx,-4.705492387,29.681219606,-4.705492387,29.681219606,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174099,district_label_differs_from_wpdx,-4.631040124,29.760927996,-4.631040124,29.760927996,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174810,district_label_differs_from_wpdx,-4.73739255,29.726699704,-4.73739255,29.726699704,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174122,district_label_differs_from_wpdx,-4.637650244,29.751909233,-4.637650244,29.751909233,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173961,district_label_differs_from_wpdx,-4.786419391,29.652977844,-4.786419391,29.652977844,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174310,district_label_differs_from_wpdx,-4.858453257,29.900805657,-4.858453257,29.900805657,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173990,district_label_differs_from_wpdx,-4.77044331,29.640095776,-4.77044331,29.640095776,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174413,district_label_differs_from_wpdx,-4.625755971,29.648741608,-4.625755971,29.648741608,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174496,district_label_differs_from_wpdx,-4.770296397,29.676939901,-4.770296397,29.676939901,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173824,district_label_differs_from_wpdx,-4.714911708,29.667556947,-4.714911708,29.667556947,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174050,region_only_no_district_match,-4.466031392,29.657367413,-4.466031392,29.657367413,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174282,district_label_differs_from_wpdx,-4.878186236,29.823983417,-4.878186236,29.823983417,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173829,district_label_differs_from_wpdx,-4.724740123,29.672393256,-4.724740123,29.672393256,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174442,district_label_differs_from_wpdx,-4.822818014,29.656427778,-4.822818014,29.656427778,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174759,district_label_differs_from_wpdx,-4.743549136,29.744970161,-4.743549136,29.744970161,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174297,district_label_differs_from_wpdx,-4.890104895,29.924017244,-4.890104895,29.924017244,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173956,district_label_differs_from_wpdx,-4.787574919,29.644744382,-4.787574919,29.644744382,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174078,region_only_no_district_match,-4.513111996,29.654914401,-4.513111996,29.654914401,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174457,district_label_differs_from_wpdx,-4.814137928,29.658523411,-4.814137928,29.658523411,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173873,district_label_differs_from_wpdx,-4.685145847,29.713654717,-4.685145847,29.713654717,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174691,district_label_differs_from_wpdx,-4.902100658,29.738510301,-4.902100658,29.738510301,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174110,district_label_differs_from_wpdx,-4.629646913,29.749185587,-4.629646913,29.749185587,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174432,district_label_differs_from_wpdx,-4.62259878,29.639499638,-4.62259878,29.639499638,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173872,district_label_differs_from_wpdx,-4.682224253,29.708589019,-4.682224253,29.708589019,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174827,district_label_differs_from_wpdx,-4.784061349,29.72385657,-4.784061349,29.72385657,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174136,district_label_differs_from_wpdx,-4.600629444,29.741359198,-4.600629444,29.741359198,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174474,district_label_differs_from_wpdx,-4.786760278,29.66906238,-4.786760278,29.66906238,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173887,district_label_differs_from_wpdx,-4.74637269,29.700923919,-4.74637269,29.700923919,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174821,district_label_differs_from_wpdx,-4.754922657,29.72802571,-4.754922657,29.72802571,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174464,district_label_differs_from_wpdx,-4.815120385,29.655461138,-4.815120385,29.655461138,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173904,district_label_differs_from_wpdx,-4.751618034,29.688123914,-4.751618034,29.688123914,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174677,district_label_differs_from_wpdx,-4.889912953,29.748454204,-4.889912953,29.748454204,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174718,district_label_differs_from_wpdx,-4.897346629,29.747191713,-4.897346629,29.747191713,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174325,district_label_differs_from_wpdx,-4.846989044,29.894570593,-4.846989044,29.894570593,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173983,district_label_differs_from_wpdx,-4.775724645,29.655039308,-4.775724645,29.655039308,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174003,district_label_differs_from_wpdx,-4.743639263,29.657274393,-4.743639263,29.657274393,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174550,district_label_differs_from_wpdx,-4.982978054,29.786700517,-4.982978054,29.786700517,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174682,district_label_differs_from_wpdx,-4.892670475,29.740994523,-4.892670475,29.740994523,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174396,region_only_no_district_match,-4.598081611,29.64173218,-4.598081611,29.64173218,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+173856,district_label_differs_from_wpdx,-4.714119746,29.676749096,-4.714119746,29.676749096,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173988,district_label_differs_from_wpdx,-4.768416633,29.645454928,-4.768416633,29.645454928,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174418,district_label_differs_from_wpdx,-4.622515277,29.640877724,-4.622515277,29.640877724,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174005,district_label_differs_from_wpdx,-4.735422569,29.653425279,-4.735422569,29.653425279,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174137,district_label_differs_from_wpdx,-4.614726125,29.739155852,-4.614726125,29.739155852,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174022,district_label_differs_from_wpdx,-4.771466369,29.605663248,-4.771466369,29.605663248,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174269,district_label_differs_from_wpdx,-4.873571642,29.817084675,-4.873571642,29.817084675,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174401,region_only_no_district_match,-4.622632923,29.637516917,-4.622632923,29.637516917,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174782,district_label_differs_from_wpdx,-4.733498892,29.740860288,-4.733498892,29.740860288,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174675,district_label_differs_from_wpdx,-4.8880226,29.742844716,-4.8880226,29.742844716,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174286,district_label_differs_from_wpdx,-4.87776598,29.829784105,-4.87776598,29.829784105,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174814,district_label_differs_from_wpdx,-4.7488917409999996,29.728938458,-4.7488917409999996,29.728938458,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173857,district_label_differs_from_wpdx,-4.711575692,29.678998643,-4.711575692,29.678998643,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173842,district_label_differs_from_wpdx,-4.696373347,29.686458523,-4.696373347,29.686458523,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174787,district_label_differs_from_wpdx,-4.726190973,29.73130493,-4.726190973,29.73130493,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174010,district_label_differs_from_wpdx,-4.747708121,29.603279799,-4.747708121,29.603279799,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174543,district_label_differs_from_wpdx,-4.955709628,29.773621759,-4.955709628,29.773621759,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174274,district_label_differs_from_wpdx,-4.870745248,29.825050743,-4.870745248,29.825050743,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174533,district_label_differs_from_wpdx,-4.961486574,29.761711288,-4.961486574,29.761711288,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174750,district_label_differs_from_wpdx,-4.745940919,29.748984542,-4.745940919,29.748984542,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174386,district_label_differs_from_wpdx,-4.596078025,29.646159136,-4.596078025,29.646159136,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174433,district_label_differs_from_wpdx,-4.829037628,29.660252547,-4.829037628,29.660252547,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174699,district_label_differs_from_wpdx,-4.91244049,29.740616182,-4.91244049,29.740616182,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174370,district_label_differs_from_wpdx,-4.551907197,29.752333674,-4.551907197,29.752333674,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174567,district_label_differs_from_wpdx,-4.99208919,29.76552639,-4.99208919,29.76552639,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174301,district_label_differs_from_wpdx,-4.881909149,29.917275897,-4.881909149,29.917275897,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174819,district_label_differs_from_wpdx,-4.75381989,29.723808237,-4.75381989,29.723808237,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174254,district_label_differs_from_wpdx,-4.885268771,29.870628785,-4.885268771,29.870628785,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174428,region_only_no_district_match,-4.614542643,29.638139918,-4.614542643,29.638139918,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174731,district_label_differs_from_wpdx,-4.901015323,29.743816746,-4.901015323,29.743816746,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+173825,district_label_differs_from_wpdx,-4.71156182,29.670496906,-4.71156182,29.670496906,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174693,district_label_differs_from_wpdx,-4.90255606,29.736398084,-4.90255606,29.736398084,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174074,region_only_no_district_match,-4.505270398,29.653603007,-4.505270398,29.653603007,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174296,district_label_differs_from_wpdx,-4.886778279,29.924768286,-4.886778279,29.924768286,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174037,district_label_differs_from_wpdx,-4.811701016,29.610952256,-4.811701016,29.610952256,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173868,district_label_differs_from_wpdx,-4.682110769,29.714265861,-4.682110769,29.714265861,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173900,district_label_differs_from_wpdx,-4.743227189,29.687906456,-4.743227189,29.687906456,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173883,district_label_differs_from_wpdx,-4.694134325,29.715440148,-4.694134325,29.715440148,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174106,district_label_differs_from_wpdx,-4.631391268,29.747475641,-4.631391268,29.747475641,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173905,district_label_differs_from_wpdx,-4.75132256,29.685415517,-4.75132256,29.685415517,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174264,district_label_differs_from_wpdx,-4.879791881,29.813877911,-4.879791881,29.813877911,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174291,district_label_differs_from_wpdx,-4.8763295,29.923290449,-4.8763295,29.923290449,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174714,district_label_differs_from_wpdx,-4.898496736,29.743819628,-4.898496736,29.743819628,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174392,district_label_differs_from_wpdx,-4.598982412,29.647747865,-4.598982412,29.647747865,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173943,district_label_differs_from_wpdx,-4.784897795,29.645515424,-4.784897795,29.645515424,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174323,district_label_differs_from_wpdx,-4.848831143,29.897536052,-4.848831143,29.897536052,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174042,excluded_no_tanzania_boundary_match,-4.445454937,29.661690554,-4.445454937,29.661690554,Kigoma,Kigoma rural,Burundi,Makamba,Lake Tanganyika,,
+173837,district_label_differs_from_wpdx,-4.714419082,29.673591868,-4.714419082,29.673591868,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174841,district_label_differs_from_wpdx,-4.794632812,29.728917038,-4.794632812,29.728917038,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174101,district_label_differs_from_wpdx,-4.636672496,29.763173707,-4.636672496,29.763173707,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174328,district_label_differs_from_wpdx,-4.842517001,29.900244384,-4.842517001,29.900244384,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173911,district_label_differs_from_wpdx,-4.754395321,29.674025606,-4.754395321,29.674025606,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174772,district_label_differs_from_wpdx,-4.728065996,29.736915307,-4.728065996,29.736915307,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174059,district_label_differs_from_wpdx,-4.48793094,29.657212669,-4.48793094,29.657212669,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173998,district_label_differs_from_wpdx,-4.761082873,29.646495857,-4.761082873,29.646495857,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174306,district_label_differs_from_wpdx,-4.877909881,29.916328767,-4.877909881,29.916328767,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174365,district_label_differs_from_wpdx,-4.547970729,29.750790101,-4.547970729,29.750790101,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173969,district_label_differs_from_wpdx,-4.800192596,29.650357381,-4.800192596,29.650357381,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174555,district_label_differs_from_wpdx,-4.98746673,29.784867778,-4.98746673,29.784867778,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174671,district_label_differs_from_wpdx,-4.876682385,29.732626097,-4.876682385,29.732626097,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174027,district_label_differs_from_wpdx,-4.803301126,29.608941098,-4.803301126,29.608941098,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174757,district_label_differs_from_wpdx,-4.74232576,29.74297488,-4.74232576,29.74297488,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174767,district_label_differs_from_wpdx,-4.732274476,29.74461352,-4.732274476,29.74461352,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174318,district_label_differs_from_wpdx,-4.852562258,29.896428845,-4.852562258,29.896428845,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174450,district_label_differs_from_wpdx,-4.82256822,29.659800587,-4.82256822,29.659800587,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174488,district_label_differs_from_wpdx,-4.767642172,29.67026217,-4.767642172,29.67026217,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174836,district_label_differs_from_wpdx,-4.79884988,29.733912753,-4.79884988,29.733912753,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174826,district_label_differs_from_wpdx,-4.782650095,29.723839526,-4.782650095,29.723839526,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173995,district_label_differs_from_wpdx,-4.766950207,29.641003165,-4.766950207,29.641003165,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174054,district_label_differs_from_wpdx,-4.473032696,29.656660152,-4.473032696,29.656660152,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174565,district_label_differs_from_wpdx,-4.991680715,29.766549904,-4.991680715,29.766549904,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174710,district_label_differs_from_wpdx,-4.906671018,29.741735527,-4.906671018,29.741735527,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174735,district_label_differs_from_wpdx,-4.84702547,29.687288381,-4.84702547,29.687288381,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174126,district_label_differs_from_wpdx,-4.631188822,29.753876208,-4.631188822,29.753876208,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174424,district_label_differs_from_wpdx,-4.621442745,29.639599964,-4.621442745,29.639599964,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174493,district_label_differs_from_wpdx,-4.760342438,29.676116041,-4.760342438,29.676116041,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174091,district_label_differs_from_wpdx,-4.634728134,29.76469537,-4.634728134,29.76469537,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174804,district_label_differs_from_wpdx,-4.752889845,29.739213209,-4.752889845,29.739213209,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174540,district_label_differs_from_wpdx,-4.958147346,29.786040155,-4.958147346,29.786040155,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174703,district_label_differs_from_wpdx,-4.894103234,29.736479633,-4.894103234,29.736479633,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174456,district_label_differs_from_wpdx,-4.815135643,29.660267899,-4.815135643,29.660267899,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173879,district_label_differs_from_wpdx,-4.691116956,29.709694565,-4.691116956,29.709694565,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174482,district_label_differs_from_wpdx,-4.782574786,29.672275461,-4.782574786,29.672275461,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173864,district_label_differs_from_wpdx,-4.678628726,29.716812171,-4.678628726,29.716812171,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173832,district_label_differs_from_wpdx,-4.720108045,29.673262218,-4.720108045,29.673262218,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174069,district_label_differs_from_wpdx,-4.49778007,29.655756968,-4.49778007,29.655756968,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174086,district_label_differs_from_wpdx,-4.643217936,29.762983822,-4.643217936,29.762983822,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174259,district_label_differs_from_wpdx,-4.882967187,29.820501292,-4.882967187,29.820501292,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173896,district_label_differs_from_wpdx,-4.746061347,29.694761839,-4.746061347,29.694761839,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173975,district_label_differs_from_wpdx,-4.759194741,29.650692888,-4.759194741,29.650692888,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174465,district_label_differs_from_wpdx,-4.809402005,29.654610927,-4.809402005,29.654610927,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173947,district_label_differs_from_wpdx,-4.808009604,29.646574873,-4.808009604,29.646574873,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174360,district_label_differs_from_wpdx,-4.496634553,29.750489853,-4.496634553,29.750489853,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174805,district_label_differs_from_wpdx,-4.755154869,29.740534422,-4.755154869,29.740534422,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174558,district_label_differs_from_wpdx,-4.982062031,29.781720364,-4.982062031,29.781720364,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+173964,district_label_differs_from_wpdx,-4.798200458,29.655470593,-4.798200458,29.655470593,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174837,district_label_differs_from_wpdx,-4.800238684,29.732728825,-4.800238684,29.732728825,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173815,district_label_differs_from_wpdx,-4.725603176,29.664858965,-4.725603176,29.664858965,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174768,district_label_differs_from_wpdx,-4.729484624,29.74421442,-4.729484624,29.74421442,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174409,district_label_differs_from_wpdx,-4.627877369,29.645295413,-4.627877369,29.645295413,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174030,district_label_differs_from_wpdx,-4.802303803,29.609311294,-4.802303803,29.609311294,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174013,district_label_differs_from_wpdx,-4.748584639,29.603985141,-4.748584639,29.603985141,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174377,district_label_differs_from_wpdx,-4.553451278,29.753803901,-4.553451278,29.753803901,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174551,district_label_differs_from_wpdx,-4.980925874,29.78706868,-4.980925874,29.78706868,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+173952,district_label_differs_from_wpdx,-4.797777102,29.642169205,-4.797777102,29.642169205,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174118,district_label_differs_from_wpdx,-4.635857979,29.749925026,-4.635857979,29.749925026,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174002,district_label_differs_from_wpdx,-4.746831268,29.658441254,-4.746831268,29.658441254,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174113,district_label_differs_from_wpdx,-4.640070946,29.744936832,-4.640070946,29.744936832,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173965,district_label_differs_from_wpdx,-4.800654249,29.654807152,-4.800654249,29.654807152,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174690,district_label_differs_from_wpdx,-4.900648471,29.738212921,-4.900648471,29.738212921,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174492,district_label_differs_from_wpdx,-4.763104191,29.673694736,-4.763104191,29.673694736,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174683,district_label_differs_from_wpdx,-4.894164128,29.74180772,-4.894164128,29.74180772,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174066,region_only_no_district_match,-4.4932467,29.654813246,-4.4932467,29.654813246,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174446,district_label_differs_from_wpdx,-4.82712282,29.660471478,-4.82712282,29.660471478,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174023,district_label_differs_from_wpdx,-4.772479222,29.604417435,-4.772479222,29.604417435,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,Kigoma
+174098,district_label_differs_from_wpdx,-4.629230271,29.758670475,-4.629230271,29.758670475,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174313,district_label_differs_from_wpdx,-4.855164744,29.900779203,-4.855164744,29.900779203,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174800,district_label_differs_from_wpdx,-4.749916564,29.735540642,-4.749916564,29.735540642,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173869,district_label_differs_from_wpdx,-4.680516837,29.713645422,-4.680516837,29.713645422,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174123,district_label_differs_from_wpdx,-4.63682489,29.75390907,-4.63682489,29.75390907,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174739,district_label_differs_from_wpdx,-4.837379355,29.699104055,-4.837379355,29.699104055,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174473,district_label_differs_from_wpdx,-4.787609278,29.667036407,-4.787609278,29.667036407,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174461,district_label_differs_from_wpdx,-4.817350337,29.660186577,-4.817350337,29.660186577,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173991,district_label_differs_from_wpdx,-4.769852971,29.644029067,-4.769852971,29.644029067,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174725,district_label_differs_from_wpdx,-4.899150431,29.749576776,-4.899150431,29.749576776,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174773,district_label_differs_from_wpdx,-4.727757618,29.735174662,-4.727757618,29.735174662,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174742,district_label_differs_from_wpdx,-4.840209526,29.691713488,-4.840209526,29.691713488,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174707,district_label_differs_from_wpdx,-4.899608369,29.740689571,-4.899608369,29.740689571,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174130,district_label_differs_from_wpdx,-4.619179423,29.725964909,-4.619179423,29.725964909,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174668,district_label_differs_from_wpdx,-4.882725861,29.735435363,-4.882725861,29.735435363,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174536,district_label_differs_from_wpdx,-4.959912735,29.774307027,-4.959912735,29.774307027,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174460,district_label_differs_from_wpdx,-4.816410343,29.660344987,-4.816410343,29.660344987,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174387,district_label_differs_from_wpdx,-4.595062893,29.648338984,-4.595062893,29.648338984,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174478,district_label_differs_from_wpdx,-4.777481756,29.669136822,-4.777481756,29.669136822,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174045,region_only_no_district_match,-4.450221977,29.659892243,-4.450221977,29.659892243,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174722,district_label_differs_from_wpdx,-4.900402283,29.747414255,-4.900402283,29.747414255,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174255,district_label_differs_from_wpdx,-4.882317883,29.830131501,-4.882317883,29.830131501,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173847,district_label_differs_from_wpdx,-4.70177657,29.680779796,-4.70177657,29.680779796,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173979,district_label_differs_from_wpdx,-4.760922192,29.65396287,-4.760922192,29.65396287,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174809,district_label_differs_from_wpdx,-4.740977957,29.731487432,-4.740977957,29.731487432,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173819,district_label_differs_from_wpdx,-4.723406097,29.668154675,-4.723406097,29.668154675,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174794,district_label_differs_from_wpdx,-4.75450482,29.73069397,-4.75450482,29.73069397,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174678,district_label_differs_from_wpdx,-4.889897096,29.751787023,-4.889897096,29.751787023,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174268,district_label_differs_from_wpdx,-4.873741125,29.819285557,-4.873741125,29.819285557,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174562,district_label_differs_from_wpdx,-4.987553021,29.783782526,-4.987553021,29.783782526,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174414,district_label_differs_from_wpdx,-4.626818132,29.65126608,-4.626818132,29.65126608,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174717,district_label_differs_from_wpdx,-4.898447916,29.745244512,-4.898447916,29.745244512,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174109,district_label_differs_from_wpdx,-4.629302642,29.750306277,-4.629302642,29.750306277,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173836,district_label_differs_from_wpdx,-4.718046579,29.67357271,-4.718046579,29.67357271,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174281,district_label_differs_from_wpdx,-4.880755342,29.821611102,-4.880755342,29.821611102,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173984,district_label_differs_from_wpdx,-4.780326924,29.653030031,-4.780326924,29.653030031,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174397,region_only_no_district_match,-4.597127323,29.641349242,-4.597127323,29.641349242,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174017,district_label_differs_from_wpdx,-4.75486907,29.607067117,-4.75486907,29.607067117,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174133,district_label_differs_from_wpdx,-4.612778167,29.748432848,-4.612778167,29.748432848,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174530,district_label_differs_from_wpdx,-4.959511061,29.768889295,-4.959511061,29.768889295,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174762,district_label_differs_from_wpdx,-4.734201771,29.744285296,-4.734201771,29.744285296,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173874,district_label_differs_from_wpdx,-4.687518693,29.712951083,-4.687518693,29.712951083,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174034,district_label_differs_from_wpdx,-4.800125799,29.60793026,-4.800125799,29.60793026,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174547,district_label_differs_from_wpdx,-4.988869828,29.790684753,-4.988869828,29.790684753,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174006,district_label_differs_from_wpdx,-4.735686659,29.655808891,-4.735686659,29.655808891,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174429,district_label_differs_from_wpdx,-4.612234817,29.639056308,-4.612234817,29.639056308,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,Kigoma
+174270,district_label_differs_from_wpdx,-4.871103872,29.820324156,-4.871103872,29.820324156,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174062,district_label_differs_from_wpdx,-4.490790917,29.657129855,-4.490790917,29.657129855,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174364,district_label_differs_from_wpdx,-4.511830171,29.759666654,-4.511830171,29.759666654,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174754,district_label_differs_from_wpdx,-4.747220684,29.747218975,-4.747220684,29.747218975,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173888,district_label_differs_from_wpdx,-4.747934346,29.705358914,-4.747934346,29.705358914,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174441,district_label_differs_from_wpdx,-4.824760992,29.656061187,-4.824760992,29.656061187,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174727,district_label_differs_from_wpdx,-4.903908427,29.747826662,-4.903908427,29.747826662,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174094,district_label_differs_from_wpdx,-4.621935476,29.752463513,-4.621935476,29.752463513,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173901,district_label_differs_from_wpdx,-4.744465782,29.691220624,-4.744465782,29.691220624,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173989,district_label_differs_from_wpdx,-4.772157504,29.645970534,-4.772157504,29.645970534,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173906,district_label_differs_from_wpdx,-4.754502122,29.68098572,-4.754502122,29.68098572,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174695,district_label_differs_from_wpdx,-4.905686342,29.734050532,-4.905686342,29.734050532,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174300,district_label_differs_from_wpdx,-4.879176141,29.912316114,-4.879176141,29.912316114,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174749,district_label_differs_from_wpdx,-4.738922367,29.748554231,-4.738922367,29.748554231,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174332,district_label_differs_from_wpdx,-4.855471168,29.897840734,-4.855471168,29.897840734,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174777,district_label_differs_from_wpdx,-4.728167644,29.739633584,-4.728167644,29.739633584,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174049,region_only_no_district_match,-4.461274049,29.658061904,-4.461274049,29.658061904,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+173851,district_label_differs_from_wpdx,-4.704878749,29.678928717,-4.704878749,29.678928717,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174077,region_only_no_district_match,-4.512288796,29.654577498,-4.512288796,29.654577498,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174060,district_label_differs_from_wpdx,-4.488563956,29.658631683,-4.488563956,29.658631683,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174295,district_label_differs_from_wpdx,-4.886471002,29.927580737,-4.886471002,29.927580737,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174038,district_label_differs_from_wpdx,-4.813353036,29.610688433,-4.813353036,29.610688433,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,Kigoma
+174380,district_label_differs_from_wpdx,-4.53925706,29.762627969,-4.53925706,29.762627969,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174451,district_label_differs_from_wpdx,-4.823720805,29.658784859,-4.823720805,29.658784859,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173899,district_label_differs_from_wpdx,-4.74120428,29.686797527,-4.74120428,29.686797527,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174483,district_label_differs_from_wpdx,-4.779106922,29.673931105,-4.779106922,29.673931105,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173878,district_label_differs_from_wpdx,-4.688318486,29.710371208,-4.688318486,29.710371208,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174319,district_label_differs_from_wpdx,-4.851937073,29.89893926,-4.851937073,29.89893926,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174302,district_label_differs_from_wpdx,-4.876108596,29.912838003,-4.876108596,29.912838003,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174053,district_label_differs_from_wpdx,-4.472098247,29.65894554,-4.472098247,29.65894554,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174055,district_label_differs_from_wpdx,-4.476647522,29.656406628,-4.476647522,29.656406628,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174434,district_label_differs_from_wpdx,-4.830301473,29.659541487,-4.830301473,29.659541487,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174732,district_label_differs_from_wpdx,-4.898583432,29.744806726,-4.898583432,29.744806726,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174702,district_label_differs_from_wpdx,-4.898852868,29.735503,-4.898852868,29.735503,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174021,district_label_differs_from_wpdx,-4.771057736,29.604405184,-4.771057736,29.604405184,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,Kigoma
+173889,district_label_differs_from_wpdx,-4.74929943,29.7067568,-4.74929943,29.7067568,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174117,district_label_differs_from_wpdx,-4.63651712,29.748340926,-4.63651712,29.748340926,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173867,district_label_differs_from_wpdx,-4.680990504,29.715382618,-4.680990504,29.715382618,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174412,district_label_differs_from_wpdx,-4.62576459,29.647618622,-4.62576459,29.647618622,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173858,district_label_differs_from_wpdx,-4.662240138,29.727774486,-4.662240138,29.727774486,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174048,region_only_no_district_match,-4.458222588,29.659045025,-4.458222588,29.659045025,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174747,district_label_differs_from_wpdx,-4.73899102,29.750433211,-4.73899102,29.750433211,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174087,district_label_differs_from_wpdx,-4.638926689,29.764376413,-4.638926689,29.764376413,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174263,district_label_differs_from_wpdx,-4.885173316,29.815859103,-4.885173316,29.815859103,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173974,district_label_differs_from_wpdx,-4.758368461,29.649424221,-4.758368461,29.649424221,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174534,district_label_differs_from_wpdx,-4.963499541,29.768304423,-4.963499541,29.768304423,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174583,region_only_no_district_match,-5.340907078,29.786050276,-5.340907078,29.786050276,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174715,district_label_differs_from_wpdx,-4.89622214,29.74381018,-4.89622214,29.74381018,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174808,district_label_differs_from_wpdx,-4.745538347,29.734200575,-4.745538347,29.734200575,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174568,district_label_differs_from_wpdx,-4.991352348,29.764241247,-4.991352348,29.764241247,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+173811,district_label_differs_from_wpdx,-4.729823934,29.657412669,-4.729823934,29.657412669,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174566,district_label_differs_from_wpdx,-4.992011532,29.766379348,-4.992011532,29.766379348,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174395,district_label_differs_from_wpdx,-4.600535926,29.644296027,-4.600535926,29.644296027,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174280,district_label_differs_from_wpdx,-4.878030036,29.821505749,-4.878030036,29.821505749,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174734,district_label_differs_from_wpdx,-4.84246423,29.683913864,-4.84246423,29.683913864,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174423,district_label_differs_from_wpdx,-4.622932722,29.638816085,-4.622932722,29.638816085,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174700,district_label_differs_from_wpdx,-4.902544702,29.735308143,-4.902544702,29.735308143,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174832,district_label_differs_from_wpdx,-4.785531727,29.726591279,-4.785531727,29.726591279,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173826,district_label_differs_from_wpdx,-4.711568288,29.673074921,-4.711568288,29.673074921,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174016,district_label_differs_from_wpdx,-4.755035807,29.606759756,-4.755035807,29.606759756,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174455,district_label_differs_from_wpdx,-4.818390256,29.660892117,-4.818390256,29.660892117,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174080,region_only_no_district_match,-4.51669602,29.654384064,-4.51669602,29.654384064,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174670,district_label_differs_from_wpdx,-4.879158807,29.733557797,-4.879158807,29.733557797,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174685,district_label_differs_from_wpdx,-4.8968021,29.738918862,-4.8968021,29.738918862,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174376,district_label_differs_from_wpdx,-4.574823935,29.745876579,-4.574823935,29.745876579,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173882,district_label_differs_from_wpdx,-4.694964851,29.713406496,-4.694964851,29.713406496,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174307,district_label_differs_from_wpdx,-4.877966157,29.916222075,-4.877966157,29.916222075,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174758,district_label_differs_from_wpdx,-4.74224333,29.743883733,-4.74224333,29.743883733,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174260,district_label_differs_from_wpdx,-4.887469218,29.817028634,-4.887469218,29.817028634,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174487,district_label_differs_from_wpdx,-4.769063502,29.671558143,-4.769063502,29.671558143,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173895,district_label_differs_from_wpdx,-4.746392683,29.695410925,-4.746392683,29.695410925,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174825,district_label_differs_from_wpdx,-4.779274383,29.723213936,-4.779274383,29.723213936,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173853,district_label_differs_from_wpdx,-4.70819524,29.678417237,-4.70819524,29.678417237,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174466,district_label_differs_from_wpdx,-4.80938276,29.654674869,-4.80938276,29.654674869,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174472,district_label_differs_from_wpdx,-4.789608754,29.665405308,-4.789608754,29.665405308,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173838,district_label_differs_from_wpdx,-4.712505784,29.674604846,-4.712505784,29.674604846,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174043,region_only_no_district_match,-4.446674484,29.661162461,-4.446674484,29.661162461,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+173985,district_label_differs_from_wpdx,-4.767381497,29.653410149,-4.767381497,29.653410149,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174125,district_label_differs_from_wpdx,-4.629544627,29.753998826,-4.629544627,29.753998826,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173910,district_label_differs_from_wpdx,-4.753858462,29.678611258,-4.753858462,29.678611258,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174092,district_label_differs_from_wpdx,-4.629232159,29.764573241,-4.629232159,29.764573241,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174075,region_only_no_district_match,-4.50742775,29.653615729,-4.50742775,29.653615729,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174783,district_label_differs_from_wpdx,-4.731177978,29.739128094,-4.731177978,29.739128094,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174366,district_label_differs_from_wpdx,-4.534852797,29.74919843,-4.534852797,29.74919843,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173953,district_label_differs_from_wpdx,-4.797379205,29.644277883,-4.797379205,29.644277883,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174287,district_label_differs_from_wpdx,-4.874338428,29.828817516,-4.874338428,29.828817516,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173863,district_label_differs_from_wpdx,-4.676852469,29.713943083,-4.676852469,29.713943083,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173970,district_label_differs_from_wpdx,-4.7938022,29.649736918,-4.7938022,29.649736918,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174556,district_label_differs_from_wpdx,-4.987527752,29.78471119,-4.987527752,29.78471119,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174107,district_label_differs_from_wpdx,-4.632526894,29.746652285,-4.632526894,29.746652285,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173821,district_label_differs_from_wpdx,-4.718754878,29.669054449,-4.718754878,29.669054449,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173843,district_label_differs_from_wpdx,-4.696441428,29.686140157,-4.696441428,29.686140157,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174028,district_label_differs_from_wpdx,-4.804771278,29.608525781,-4.804771278,29.608525781,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174011,district_label_differs_from_wpdx,-4.748091485,29.604585673,-4.748091485,29.604585673,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174292,district_label_differs_from_wpdx,-4.881968107,29.924798576,-4.881968107,29.924798576,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174085,region_only_no_district_match,-4.529856264,29.653428873,-4.529856264,29.653428873,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174070,region_only_no_district_match,-4.499232769,29.65493965,-4.499232769,29.65493965,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174275,district_label_differs_from_wpdx,-4.871336468,29.827366019,-4.871336468,29.827366019,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174097,district_label_differs_from_wpdx,-4.626644926,29.759023961,-4.626644926,29.759023961,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173959,district_label_differs_from_wpdx,-4.783565927,29.651891499,-4.783565927,29.651891499,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174324,district_label_differs_from_wpdx,-4.847123811,29.90040432,-4.847123811,29.90040432,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173996,district_label_differs_from_wpdx,-4.765083303,29.643803066,-4.765083303,29.643803066,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174801,district_label_differs_from_wpdx,-4.748022064,29.735049197,-4.748022064,29.735049197,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174371,district_label_differs_from_wpdx,-4.554511484,29.753613813,-4.554511484,29.753613813,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174440,district_label_differs_from_wpdx,-4.826117675,29.656266808,-4.826117675,29.656266808,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174102,district_label_differs_from_wpdx,-4.640195401,29.761813824,-4.640195401,29.761813824,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174391,district_label_differs_from_wpdx,-4.60020812,29.650606644,-4.60020812,29.650606644,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174820,district_label_differs_from_wpdx,-4.755305478,29.725363741,-4.755305478,29.725363741,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174419,district_label_differs_from_wpdx,-4.621818704,29.641036907,-4.621818704,29.641036907,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174769,district_label_differs_from_wpdx,-4.728293433,29.744139978,-4.728293433,29.744139978,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174408,district_label_differs_from_wpdx,-4.627633263,29.644494032,-4.627633263,29.644494032,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174537,district_label_differs_from_wpdx,-4.962178294,29.778402831,-4.962178294,29.778402831,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174388,district_label_differs_from_wpdx,-4.595815052,29.651228457,-4.595815052,29.651228457,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173997,district_label_differs_from_wpdx,-4.762015544,29.64246289,-4.762015544,29.64246289,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174459,district_label_differs_from_wpdx,-4.818778027,29.659504672,-4.818778027,29.659504672,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174674,district_label_differs_from_wpdx,-4.885706102,29.741573961,-4.885706102,29.741573961,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+173875,district_label_differs_from_wpdx,-4.688364215,29.712706804,-4.688364215,29.712706804,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174435,district_label_differs_from_wpdx,-4.833350994,29.659693886,-4.833350994,29.659693886,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174689,district_label_differs_from_wpdx,-4.898558631,29.737371554,-4.898558631,29.737371554,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174303,district_label_differs_from_wpdx,-4.876880494,29.914893465,-4.876880494,29.914893465,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174112,district_label_differs_from_wpdx,-4.636553379,29.752026998,-4.636553379,29.752026998,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174721,district_label_differs_from_wpdx,-4.896762779,29.751827445,-4.896762779,29.751827445,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174542,district_label_differs_from_wpdx,-4.954153113,29.777684358,-4.954153113,29.777684358,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174256,district_label_differs_from_wpdx,-4.884092728,29.827864917,-4.884092728,29.827864917,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174359,district_label_differs_from_wpdx,-4.487458022,29.759870515,-4.487458022,29.759870515,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174491,district_label_differs_from_wpdx,-4.763518342,29.67268851,-4.763518342,29.67268851,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174084,region_only_no_district_match,-4.524971412,29.653128034,-4.524971412,29.653128034,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+173870,district_label_differs_from_wpdx,-4.675419271,29.711853338,-4.675419271,29.711853338,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174462,district_label_differs_from_wpdx,-4.818308325,29.65629864,-4.818308325,29.65629864,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174039,region_only_no_district_match,-4.817556527,29.610818827,-4.817556527,29.610818827,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174476,district_label_differs_from_wpdx,-4.782939011,29.666805317,-4.782939011,29.666805317,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174840,district_label_differs_from_wpdx,-4.798502416,29.729992195,-4.798502416,29.729992195,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174726,district_label_differs_from_wpdx,-4.901881576,29.746852735,-4.901881576,29.746852735,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174327,district_label_differs_from_wpdx,-4.843712932,29.900332246,-4.843712932,29.900332246,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173981,district_label_differs_from_wpdx,-4.769085414,29.654018386,-4.769085414,29.654018386,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173907,district_label_differs_from_wpdx,-4.750903766,29.680783238,-4.750903766,29.680783238,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174129,district_label_differs_from_wpdx,-4.613271114,29.724924671,-4.613271114,29.724924671,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174398,region_only_no_district_match,-4.592921472,29.642914279,-4.592921472,29.642914279,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174134,district_label_differs_from_wpdx,-4.60084364,29.729358538,-4.60084364,29.729358538,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173949,district_label_differs_from_wpdx,-4.799129771,29.648693916,-4.799129771,29.648693916,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174552,district_label_differs_from_wpdx,-4.978885084,29.785099523,-4.978885084,29.785099523,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+173966,district_label_differs_from_wpdx,-4.802354985,29.654388222,-4.802354985,29.654388222,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174780,district_label_differs_from_wpdx,-4.730516604,29.740607926,-4.730516604,29.740607926,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173902,district_label_differs_from_wpdx,-4.747414415,29.693299928,-4.747414415,29.693299928,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174679,district_label_differs_from_wpdx,-4.886671673,29.753184659,-4.886671673,29.753184659,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174684,district_label_differs_from_wpdx,-4.894408648,29.74003115,-4.894408648,29.74003115,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174065,region_only_no_district_match,-4.491393753,29.655245636,-4.491393753,29.655245636,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174007,district_label_differs_from_wpdx,-4.749087705,29.603060257,-4.749087705,29.603060257,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174420,district_label_differs_from_wpdx,-4.624367277,29.640840572,-4.624367277,29.640840572,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174271,district_label_differs_from_wpdx,-4.872743635,29.821690881,-4.872743635,29.821690881,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174024,district_label_differs_from_wpdx,-4.774137807,29.603723855,-4.774137807,29.603723855,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,Kigoma
+174403,district_label_differs_from_wpdx,-4.623548877,29.638747783,-4.623548877,29.638747783,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173850,district_label_differs_from_wpdx,-4.706065314,29.675999569,-4.706065314,29.675999569,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174753,district_label_differs_from_wpdx,-4.742471153,29.746742915,-4.742471153,29.746742915,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174124,district_label_differs_from_wpdx,-4.629442482,29.757687037,-4.629442482,29.757687037,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173963,district_label_differs_from_wpdx,-4.793548519,29.655917042,-4.793548519,29.655917042,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174288,district_label_differs_from_wpdx,-4.874362122,29.82716972,-4.874362122,29.82716972,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174557,district_label_differs_from_wpdx,-4.985619904,29.78334322,-4.985619904,29.78334322,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174093,district_label_differs_from_wpdx,-4.626021068,29.761835762,-4.626021068,29.761835762,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173992,district_label_differs_from_wpdx,-4.762170967,29.63729321,-4.762170967,29.63729321,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174415,district_label_differs_from_wpdx,-4.623397004,29.644272311,-4.623397004,29.644272311,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174816,district_label_differs_from_wpdx,-4.750546448,29.727692718,-4.750546448,29.727692718,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173818,district_label_differs_from_wpdx,-4.721232392,29.664375799,-4.721232392,29.664375799,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174494,district_label_differs_from_wpdx,-4.767215992,29.673247983,-4.767215992,29.673247983,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173831,district_label_differs_from_wpdx,-4.721117516,29.672925545,-4.721117516,29.672925545,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174029,district_label_differs_from_wpdx,-4.803218283,29.608619907,-4.803218283,29.608619907,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174444,district_label_differs_from_wpdx,-4.827183617,29.658266109,-4.827183617,29.658266109,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174299,district_label_differs_from_wpdx,-4.883095398,29.92197879,-4.883095398,29.92197879,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174312,district_label_differs_from_wpdx,-4.858756957,29.904840578,-4.858756957,29.904840578,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174001,district_label_differs_from_wpdx,-4.749357833,29.659788776,-4.749357833,29.659788776,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174033,district_label_differs_from_wpdx,-4.801160826,29.608186672,-4.801160826,29.608186672,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174479,district_label_differs_from_wpdx,-4.778648667,29.669865397,-4.778648667,29.669865397,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174056,district_label_differs_from_wpdx,-4.479490369,29.656232733,-4.479490369,29.656232733,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174331,district_label_differs_from_wpdx,-4.85946502,29.89790967,-4.85946502,29.89790967,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174116,district_label_differs_from_wpdx,-4.638450272,29.747717249,-4.638450272,29.747717249,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174546,district_label_differs_from_wpdx,-4.98596938,29.789394931,-4.98596938,29.789394931,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174701,district_label_differs_from_wpdx,-4.90219081,29.734736496,-4.90219081,29.734736496,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174363,district_label_differs_from_wpdx,-4.504467647,29.750088028,-4.504467647,29.750088028,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173890,district_label_differs_from_wpdx,-4.750097385,29.704537537,-4.750097385,29.704537537,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174447,district_label_differs_from_wpdx,-4.825393701,29.660499102,-4.825393701,29.660499102,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174430,district_label_differs_from_wpdx,-4.609337783,29.639283197,-4.609337783,29.639283197,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,Kigoma
+174728,district_label_differs_from_wpdx,-4.902239869,29.745448454,-4.902239869,29.745448454,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174844,district_label_differs_from_wpdx,-4.812043511,29.731162937,-4.812043511,29.731162937,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174743,district_label_differs_from_wpdx,-4.863951482,29.697167354,-4.863951482,29.697167354,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173885,district_label_differs_from_wpdx,-4.741046257,29.700874871,-4.741046257,29.700874871,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174706,district_label_differs_from_wpdx,-4.897636544,29.741532213,-4.897636544,29.741532213,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174574,region_only_no_district_match,-5.344024129,29.784215662,-5.344024129,29.784215662,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174469,district_label_differs_from_wpdx,-4.805309758,29.653957717,-4.805309758,29.653957717,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174529,district_label_differs_from_wpdx,-4.958203397,29.773084913,-4.958203397,29.773084913,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174776,district_label_differs_from_wpdx,-4.724751611,29.737682821,-4.724751611,29.737682821,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174267,district_label_differs_from_wpdx,-4.877348342,29.819585547,-4.877348342,29.819585547,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174664,district_label_differs_from_wpdx,-4.880399686,29.73966854,-4.880399686,29.73966854,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174061,district_label_differs_from_wpdx,-4.489109482,29.658919112,-4.489109482,29.658919112,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173846,district_label_differs_from_wpdx,-4.701366025,29.686122755,-4.701366025,29.686122755,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173978,district_label_differs_from_wpdx,-4.758452922,29.654251374,-4.758452922,29.654251374,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174316,district_label_differs_from_wpdx,-4.854580306,29.89509975,-4.854580306,29.89509975,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174738,district_label_differs_from_wpdx,-4.840131137,29.697019369,-4.840131137,29.697019369,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174793,district_label_differs_from_wpdx,-4.749878042,29.732812826,-4.749878042,29.732812826,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173814,district_label_differs_from_wpdx,-4.7229463,29.654219766,-4.7229463,29.654219766,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174561,district_label_differs_from_wpdx,-4.981226027,29.783959032,-4.981226027,29.783959032,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+173946,district_label_differs_from_wpdx,-4.810866186,29.645567119,-4.810866186,29.645567119,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174052,region_only_no_district_match,-4.471182595,29.656085125,-4.471182595,29.656085125,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174427,district_label_differs_from_wpdx,-4.619944735,29.638707169,-4.619944735,29.638707169,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,Kigoma
+174284,district_label_differs_from_wpdx,-4.882360024,29.826523183,-4.882360024,29.826523183,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173835,district_label_differs_from_wpdx,-4.717514867,29.678008165,-4.717514867,29.678008165,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174761,district_label_differs_from_wpdx,-4.735913386,29.745726008,-4.735913386,29.745726008,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174694,district_label_differs_from_wpdx,-4.905485347,29.736855043,-4.905485347,29.736855043,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174812,district_label_differs_from_wpdx,-4.741332165,29.729365257,-4.741332165,29.729365257,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174119,district_label_differs_from_wpdx,-4.640526863,29.749735925,-4.640526863,29.749735925,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174696,district_label_differs_from_wpdx,-4.905920009,29.733599975,-4.905920009,29.733599975,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174020,district_label_differs_from_wpdx,-4.768467053,29.604188024,-4.768467053,29.604188024,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174834,district_label_differs_from_wpdx,-4.792321248,29.728936914,-4.792321248,29.728936914,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173812,district_label_differs_from_wpdx,-4.727352357,29.657882375,-4.727352357,29.657882375,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174733,district_label_differs_from_wpdx,-4.846270962,29.681303011,-4.846270962,29.681303011,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174132,district_label_differs_from_wpdx,-4.609026386,29.732550067,-4.609026386,29.732550067,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174089,district_label_differs_from_wpdx,-4.645176289,29.758451062,-4.645176289,29.758451062,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174697,district_label_differs_from_wpdx,-4.909253323,29.731712417,-4.909253323,29.731712417,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174760,district_label_differs_from_wpdx,-4.736451804,29.74246564,-4.736451804,29.74246564,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174829,district_label_differs_from_wpdx,-4.790102418,29.724924206,-4.790102418,29.724924206,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174076,region_only_no_district_match,-4.509565666,29.654227039,-4.509565666,29.654227039,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174570,district_label_differs_from_wpdx,-4.991594694,29.761056922,-4.991594694,29.761056922,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174454,district_label_differs_from_wpdx,-4.82014653,29.659888259,-4.82014653,29.659888259,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173862,district_label_differs_from_wpdx,-4.674637394,29.71608227,-4.674637394,29.71608227,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174484,district_label_differs_from_wpdx,-4.776002992,29.674067274,-4.776002992,29.674067274,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174047,region_only_no_district_match,-4.455001006,29.659124178,-4.455001006,29.659124178,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174071,region_only_no_district_match,-4.501277391,29.654671667,-4.501277391,29.654671667,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174748,district_label_differs_from_wpdx,-4.741681361,29.748691579,-4.741681361,29.748691579,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174088,district_label_differs_from_wpdx,-4.640628775,29.757993041,-4.640628775,29.757993041,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173973,district_label_differs_from_wpdx,-4.760512727,29.645199463,-4.760512727,29.645199463,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174716,district_label_differs_from_wpdx,-4.895238344,29.746056709,-4.895238344,29.746056709,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174467,district_label_differs_from_wpdx,-4.807609506,29.654587474,-4.807609506,29.654587474,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174321,district_label_differs_from_wpdx,-4.84798805,29.902692666,-4.84798805,29.902692666,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173941,district_label_differs_from_wpdx,-5.162983538,29.824173406,-5.162983538,29.824173406,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,Uvinza
+174103,district_label_differs_from_wpdx,-4.636590969,29.755324915,-4.636590969,29.755324915,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174792,district_label_differs_from_wpdx,-4.720564038,29.729054317,-4.720564038,29.729054317,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174560,district_label_differs_from_wpdx,-4.977927454,29.779859598,-4.977927454,29.779859598,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+173839,district_label_differs_from_wpdx,-4.709929324,29.673400194,-4.709929324,29.673400194,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174032,district_label_differs_from_wpdx,-4.801289378,29.607362571,-4.801289378,29.607362571,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174407,district_label_differs_from_wpdx,-4.625916995,29.643498547,-4.625916995,29.643498547,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174015,district_label_differs_from_wpdx,-4.755147603,29.605474333,-4.755147603,29.605474333,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173958,district_label_differs_from_wpdx,-4.786284765,29.648626842,-4.786284765,29.648626842,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174797,district_label_differs_from_wpdx,-4.756098457,29.737380383,-4.756098457,29.737380383,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174452,district_label_differs_from_wpdx,-4.821304604,29.658247452,-4.821304604,29.658247452,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174379,district_label_differs_from_wpdx,-4.547351997,29.757618697,-4.547351997,29.757618697,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174000,district_label_differs_from_wpdx,-4.749143666,29.65852161,-4.749143666,29.65852161,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174057,district_label_differs_from_wpdx,-4.482025089,29.656733945,-4.482025089,29.656733945,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173971,district_label_differs_from_wpdx,-4.790764018,29.650359519,-4.790764018,29.650359519,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174692,district_label_differs_from_wpdx,-4.902799932,29.738426382,-4.902799932,29.738426382,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174367,district_label_differs_from_wpdx,-4.539927101,29.746746674,-4.539927101,29.746746674,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174665,district_label_differs_from_wpdx,-4.881173662,29.739200678,-4.881173662,29.739200678,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174486,district_label_differs_from_wpdx,-4.770605466,29.672951015,-4.770605466,29.672951015,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174765,district_label_differs_from_wpdx,-4.731058928,29.746242525,-4.731058928,29.746242525,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173844,district_label_differs_from_wpdx,-4.699438769,29.684361534,-4.699438769,29.684361534,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174320,district_label_differs_from_wpdx,-4.84987285,29.901906959,-4.84987285,29.901906959,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174752,district_label_differs_from_wpdx,-4.744936031,29.746987285,-4.744936031,29.746987285,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174802,district_label_differs_from_wpdx,-4.748715054,29.737031034,-4.748715054,29.737031034,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174064,region_only_no_district_match,-4.49014635,29.656145596,-4.49014635,29.656145596,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174729,district_label_differs_from_wpdx,-4.903411733,29.744508025,-4.903411733,29.744508025,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174439,district_label_differs_from_wpdx,-4.828640628,29.657045674,-4.828640628,29.657045674,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174437,district_label_differs_from_wpdx,-4.830076399,29.658556963,-4.830076399,29.658556963,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174289,district_label_differs_from_wpdx,-4.880145029,29.920443268,-4.880145029,29.920443268,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173993,district_label_differs_from_wpdx,-4.76148501,29.635300044,-4.76148501,29.635300044,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174817,district_label_differs_from_wpdx,-4.750273038,29.72704007,-4.750273038,29.72704007,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174372,district_label_differs_from_wpdx,-4.558019613,29.750330197,-4.558019613,29.750330197,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174538,district_label_differs_from_wpdx,-4.958866949,29.780645733,-4.958866949,29.780645733,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174422,district_label_differs_from_wpdx,-4.623290148,29.639977082,-4.623290148,29.639977082,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174577,district_label_differs_from_wpdx,-5.348716547,29.782477826,-5.348716547,29.782477826,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,Uvinza
+174128,district_label_differs_from_wpdx,-4.614528349,29.720311673,-4.614528349,29.720311673,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173827,district_label_differs_from_wpdx,-4.723127243,29.673905461,-4.723127243,29.673905461,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173866,district_label_differs_from_wpdx,-4.681091968,29.717800564,-4.681091968,29.717800564,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174108,district_label_differs_from_wpdx,-4.625217506,29.749624585,-4.625217506,29.749624585,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173877,district_label_differs_from_wpdx,-4.689947252,29.716534123,-4.689947252,29.716534123,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174720,district_label_differs_from_wpdx,-4.894077937,29.749495417,-4.894077937,29.749495417,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+173894,district_label_differs_from_wpdx,-4.745551216,29.697832315,-4.745551216,29.697832315,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174262,district_label_differs_from_wpdx,-4.882933853,29.816980715,-4.882933853,29.816980715,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174257,district_label_differs_from_wpdx,-4.885208935,29.824178406,-4.885208935,29.824178406,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174471,district_label_differs_from_wpdx,-4.791158615,29.666999607,-4.791158615,29.666999607,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174044,region_only_no_district_match,-4.448514357,29.660427252,-4.448514357,29.660427252,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174390,district_label_differs_from_wpdx,-4.597239645,29.651987438,-4.597239645,29.651987438,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173854,district_label_differs_from_wpdx,-4.707815905,29.676411864,-4.707815905,29.676411864,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173909,district_label_differs_from_wpdx,-4.747977909,29.67840427,-4.747977909,29.67840427,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173986,district_label_differs_from_wpdx,-4.772027883,29.65171721,-4.772027883,29.65171721,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174770,district_label_differs_from_wpdx,-4.727747044,29.74420988,-4.727747044,29.74420988,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174405,district_label_differs_from_wpdx,-4.625163385,29.640902615,-4.625163385,29.640902615,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174784,district_label_differs_from_wpdx,-4.734368398,29.736667095,-4.734368398,29.736667095,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174669,district_label_differs_from_wpdx,-4.881964073,29.734061438,-4.881964073,29.734061438,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174553,district_label_differs_from_wpdx,-4.985915871,29.785696178,-4.985915871,29.785696178,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+173954,district_label_differs_from_wpdx,-4.791494847,29.644921426,-4.791494847,29.644921426,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174688,district_label_differs_from_wpdx,-4.898867716,29.738942265,-4.898867716,29.738942265,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+173859,district_label_differs_from_wpdx,-4.676655222,29.720138919,-4.676655222,29.720138919,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174375,district_label_differs_from_wpdx,-4.569788985,29.748601791,-4.569788985,29.748601791,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174308,district_label_differs_from_wpdx,-4.85614819,29.90047374,-4.85614819,29.90047374,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174160,district_label_differs_from_wpdx,-4.936278604,29.901049065,-4.936278604,29.901049065,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Uvinza
+173822,district_label_differs_from_wpdx,-4.717873733,29.668987376,-4.717873733,29.668987376,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174785,district_label_differs_from_wpdx,-4.733280089,29.733458753,-4.733280089,29.733458753,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174025,district_label_differs_from_wpdx,-4.776034765,29.603645779,-4.776034765,29.603645779,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,Kigoma
+174012,district_label_differs_from_wpdx,-4.748216,29.604240427,-4.748216,29.604240427,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174276,district_label_differs_from_wpdx,-4.874315747,29.826104991,-4.874315747,29.826104991,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174824,district_label_differs_from_wpdx,-4.775396144,29.719553524,-4.775396144,29.719553524,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174475,district_label_differs_from_wpdx,-4.784323875,29.665284481,-4.784323875,29.665284481,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174096,district_label_differs_from_wpdx,-4.627837302,29.756584358,-4.627837302,29.756584358,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174756,district_label_differs_from_wpdx,-4.745601,29.744317131,-4.745601,29.744317131,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173908,district_label_differs_from_wpdx,-4.749228842,29.679774594,-4.749228842,29.679774594,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174309,district_label_differs_from_wpdx,-4.856514427,29.901845198,-4.856514427,29.901845198,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173886,district_label_differs_from_wpdx,-4.74490114,29.703364302,-4.74490114,29.703364302,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174443,district_label_differs_from_wpdx,-4.824953916,29.657036741,-4.824953916,29.657036741,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174426,district_label_differs_from_wpdx,-4.620408134,29.639299862,-4.620408134,29.639299862,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174573,district_label_differs_from_wpdx,-4.989090235,29.758332342,-4.989090235,29.758332342,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174311,district_label_differs_from_wpdx,-4.857319593,29.90424265,-4.857319593,29.90424265,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174705,district_label_differs_from_wpdx,-4.897377374,29.74217958,-4.897377374,29.74217958,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174294,district_label_differs_from_wpdx,-4.884502834,29.924612035,-4.884502834,29.924612035,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173881,district_label_differs_from_wpdx,-4.691934703,29.713303532,-4.691934703,29.713303532,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174330,district_label_differs_from_wpdx,-4.852319936,29.903326497,-4.852319936,29.903326497,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174779,district_label_differs_from_wpdx,-4.727915744,29.741453936,-4.727915744,29.741453936,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173898,district_label_differs_from_wpdx,-4.738406123,29.692675417,-4.738406123,29.692675417,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174724,district_label_differs_from_wpdx,-4.900907255,29.747969585,-4.900907255,29.747969585,Kigoma,Kigoma rural,Tanzania,Kigoma,Uvinza,Kigoma,Kigoma
+174266,district_label_differs_from_wpdx,-4.880849148,29.818227572,-4.880849148,29.818227572,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+173849,district_label_differs_from_wpdx,-4.702955967,29.678420168,-4.702955967,29.678420168,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174079,region_only_no_district_match,-4.515511497,29.654448842,-4.515511497,29.654448842,Kigoma,Kigoma rural,Tanzania,Kigoma,Lake Tanganyika,Kigoma,
+174040,district_label_differs_from_wpdx,-4.471797888,29.660023219,-4.471797888,29.660023219,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174394,district_label_differs_from_wpdx,-4.601292566,29.64583923,-4.601292566,29.64583923,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
+174277,district_label_differs_from_wpdx,-4.874686214,29.825162826,-4.874686214,29.825162826,Kigoma,Kigoma rural,Tanzania,Kigoma,Kigoma Rural,Kigoma,Kigoma
