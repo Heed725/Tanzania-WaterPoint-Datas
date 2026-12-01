@@ -1,27 +1,182 @@
-level,region,district,points,file
-region,Dodoma,,2,regions/dodoma.geojson
-region,Iringa,,2,regions/iringa.geojson
-region,Kigoma,,965,regions/kigoma.geojson
-region,Morogoro,,4,regions/morogoro.geojson
-region,Mwanza,,3,regions/mwanza.geojson
-region,Njombe,,1,regions/njombe.geojson
-region,Pwani,,7,regions/pwani.geojson
-region,Simiyu,,1,regions/simiyu.geojson
-region,Singida,,10,regions/singida.geojson
-region,Tabora,,3,regions/tabora.geojson
-district,Dodoma,Dodoma,2,districts/dodoma/dodoma.geojson
-district,Iringa,Kilolo,1,districts/iringa/kilolo.geojson
-district,Iringa,Mufindi,1,districts/iringa/mufindi.geojson
-district,Kigoma,Kasulu,2,districts/kigoma/kasulu.geojson
-district,Kigoma,Kigoma,665,districts/kigoma/kigoma.geojson
-district,Kigoma,Uvinza,259,districts/kigoma/uvinza.geojson
-district,Morogoro,Morogoro,4,districts/morogoro/morogoro.geojson
-district,Mwanza,Ilemela,1,districts/mwanza/ilemela.geojson
-district,Mwanza,Nyamagana,2,districts/mwanza/nyamagana.geojson
-district,Njombe,Ludewa,1,districts/njombe/ludewa.geojson
-district,Pwani,Kisarawe,7,districts/pwani/kisarawe.geojson
-district,Simiyu,Busega,1,districts/simiyu/busega.geojson
-district,Singida,Ikungi,1,districts/singida/ikungi.geojson
-district,Singida,Manyoni,3,districts/singida/manyoni.geojson
-district,Singida,Singida,6,districts/singida/singida.geojson
-district,Tabora,Igunga,3,districts/tabora/igunga.geojson
+level,region,district,adm2_code,points,file
+region,Arusha,,,1175,regions/arusha.geojson
+region,Dar es Salaam,,,2,regions/dar-es-salaam.geojson
+region,Dodoma,,,2953,regions/dodoma.geojson
+region,Geita,,,355,regions/geita.geojson
+region,Iringa,,,53,regions/iringa.geojson
+region,Kagera,,,2808,regions/kagera.geojson
+region,Kaskazini Pemba,,,0,regions/kaskazini-pemba.geojson
+region,Kaskazini Unguja,,,0,regions/kaskazini-unguja.geojson
+region,Katavi,,,0,regions/katavi.geojson
+region,Kigoma,,,2130,regions/kigoma.geojson
+region,Kilimanjaro,,,1923,regions/kilimanjaro.geojson
+region,Kusini Pemba,,,0,regions/kusini-pemba.geojson
+region,Kusini Unguja,,,0,regions/kusini-unguja.geojson
+region,Lindi,,,193,regions/lindi.geojson
+region,Manyara,,,149,regions/manyara.geojson
+region,Mara,,,358,regions/mara.geojson
+region,Mbeya,,,0,regions/mbeya.geojson
+region,Mjini Magharibi,,,0,regions/mjini-magharibi.geojson
+region,Morogoro,,,1307,regions/morogoro.geojson
+region,Mtwara,,,421,regions/mtwara.geojson
+region,Mwanza,,,1046,regions/mwanza.geojson
+region,Njombe,,,2117,regions/njombe.geojson
+region,Pwani,,,1422,regions/pwani.geojson
+region,Rukwa,,,487,regions/rukwa.geojson
+region,Ruvuma,,,823,regions/ruvuma.geojson
+region,Shinyanga,,,445,regions/shinyanga.geojson
+region,Simiyu,,,992,regions/simiyu.geojson
+region,Singida,,,2131,regions/singida.geojson
+region,Songwe,,,801,regions/songwe.geojson
+region,Tabora,,,1652,regions/tabora.geojson
+region,Tanga,,,345,regions/tanga.geojson
+district,Arusha,Arumeru,02-02,47,districts/arusha/arumeru.geojson
+district,Arusha,Arusha,02-06,0,districts/arusha/arusha.geojson
+district,Arusha,Karatu,02-04,512,districts/arusha/karatu.geojson
+district,Arusha,Longido,02-03,307,districts/arusha/longido.geojson
+district,Arusha,Monduli,02-01,307,districts/arusha/monduli.geojson
+district,Arusha,Ngorongoro,02-05,2,districts/arusha/ngorongoro.geojson
+district,Dar es Salaam,Ilala,07-02,2,districts/dar-es-salaam/ilala.geojson
+district,Dar es Salaam,Kigamboni,07-04,0,districts/dar-es-salaam/kigamboni.geojson
+district,Dar es Salaam,Kinondoni,07-01,0,districts/dar-es-salaam/kinondoni.geojson
+district,Dar es Salaam,Temeke,07-03,0,districts/dar-es-salaam/temeke.geojson
+district,Dar es Salaam,Ubungo,07-05,0,districts/dar-es-salaam/ubungo.geojson
+district,Dodoma,Bahi,01-06,353,districts/dodoma/bahi.geojson
+district,Dodoma,Chamwino,01-04,454,districts/dodoma/chamwino.geojson
+district,Dodoma,Chemba,01-07,436,districts/dodoma/chemba.geojson
+district,Dodoma,Dodoma,01-05,367,districts/dodoma/dodoma.geojson
+district,Dodoma,Kondoa,01-01,569,districts/dodoma/kondoa.geojson
+district,Dodoma,Kongwa,01-03,380,districts/dodoma/kongwa.geojson
+district,Dodoma,Mpwapwa,01-02,394,districts/dodoma/mpwapwa.geojson
+district,Geita,Bukombe,25-04,0,districts/geita/bukombe.geojson
+district,Geita,Chato,25-05,345,districts/geita/chato.geojson
+district,Geita,Geita,25-01,7,districts/geita/geita.geojson
+district,Geita,Mbogwe,25-03,0,districts/geita/mbogwe.geojson
+district,Geita,Nyang'hwale,25-02,0,districts/geita/nyang-hwale.geojson
+district,Iringa,Iringa,11-01,0,districts/iringa/iringa.geojson
+district,Iringa,Kilolo,11-03,4,districts/iringa/kilolo.geojson
+district,Iringa,Mufindi,11-02,49,districts/iringa/mufindi.geojson
+district,Kagera,Biharamulo,18-04,244,districts/kagera/biharamulo.geojson
+district,Kagera,Bukoba,18-02,567,districts/kagera/bukoba.geojson
+district,Kagera,Karagwe,18-01,23,districts/kagera/karagwe.geojson
+district,Kagera,Kyerwa,18-06,0,districts/kagera/kyerwa.geojson
+district,Kagera,Missenyi,18-07,522,districts/kagera/missenyi.geojson
+district,Kagera,Muleba,18-03,480,districts/kagera/muleba.geojson
+district,Kagera,Ngara,18-05,972,districts/kagera/ngara.geojson
+district,Kaskazini Pemba,Micheweni,54-02,0,districts/kaskazini-pemba/micheweni.geojson
+district,Kaskazini Pemba,Wete,54-01,0,districts/kaskazini-pemba/wete.geojson
+district,Kaskazini Unguja,Kaskazini A,51-01,0,districts/kaskazini-unguja/kaskazini-a.geojson
+district,Kaskazini Unguja,Kaskazini B,51-02,0,districts/kaskazini-unguja/kaskazini-b.geojson
+district,Katavi,Mlele,23-03,0,districts/katavi/mlele.geojson
+district,Katavi,Mpanda,23-01,0,districts/katavi/mpanda.geojson
+district,Katavi,Tanganyika,23-02,0,districts/katavi/tanganyika.geojson
+district,Kigoma,Buhigwe,16-05,0,districts/kigoma/buhigwe.geojson
+district,Kigoma,Kakonko,16-06,0,districts/kigoma/kakonko.geojson
+district,Kigoma,Kasulu,16-02,4,districts/kigoma/kasulu.geojson
+district,Kigoma,Kibondo,16-01,0,districts/kigoma/kibondo.geojson
+district,Kigoma,Kigoma,16-03,1468,districts/kigoma/kigoma.geojson
+district,Kigoma,Uvinza,16-04,570,districts/kigoma/uvinza.geojson
+district,Kilimanjaro,Hai,03-05,0,districts/kilimanjaro/hai.geojson
+district,Kilimanjaro,Moshi,03-04,3,districts/kilimanjaro/moshi.geojson
+district,Kilimanjaro,Mwanga,03-02,1306,districts/kilimanjaro/mwanga.geojson
+district,Kilimanjaro,Rombo,03-01,0,districts/kilimanjaro/rombo.geojson
+district,Kilimanjaro,Same,03-03,614,districts/kilimanjaro/same.geojson
+district,Kilimanjaro,Siha,03-06,0,districts/kilimanjaro/siha.geojson
+district,Kusini Pemba,Chake Chake,55-01,0,districts/kusini-pemba/chake-chake.geojson
+district,Kusini Pemba,Mkoani,55-02,0,districts/kusini-pemba/mkoani.geojson
+district,Kusini Unguja,Kati,52-01,0,districts/kusini-unguja/kati.geojson
+district,Kusini Unguja,Kusini,52-02,0,districts/kusini-unguja/kusini.geojson
+district,Lindi,Kilwa,08-01,0,districts/lindi/kilwa.geojson
+district,Lindi,Lindi,08-02,0,districts/lindi/lindi.geojson
+district,Lindi,Liwale,08-04,192,districts/lindi/liwale.geojson
+district,Lindi,Nachingwea,08-03,1,districts/lindi/nachingwea.geojson
+district,Lindi,Ruangwa,08-05,0,districts/lindi/ruangwa.geojson
+district,Manyara,Babati,21-01,8,districts/manyara/babati.geojson
+district,Manyara,Hanang,21-02,1,districts/manyara/hanang.geojson
+district,Manyara,Kiteto,21-05,140,districts/manyara/kiteto.geojson
+district,Manyara,Mbulu,21-03,0,districts/manyara/mbulu.geojson
+district,Manyara,Simanjiro,21-04,0,districts/manyara/simanjiro.geojson
+district,Mara,Bunda,20-04,358,districts/mara/bunda.geojson
+district,Mara,Butiama,20-05,0,districts/mara/butiama.geojson
+district,Mara,Musoma,20-03,0,districts/mara/musoma.geojson
+district,Mara,Rorya,20-06,0,districts/mara/rorya.geojson
+district,Mara,Serengeti,20-02,0,districts/mara/serengeti.geojson
+district,Mara,Tarime,20-01,0,districts/mara/tarime.geojson
+district,Mbeya,Chunya,12-01,0,districts/mbeya/chunya.geojson
+district,Mbeya,Kyela,12-03,0,districts/mbeya/kyela.geojson
+district,Mbeya,Mbarali,12-05,0,districts/mbeya/mbarali.geojson
+district,Mbeya,Mbeya,12-02,0,districts/mbeya/mbeya.geojson
+district,Mbeya,Rungwe,12-04,0,districts/mbeya/rungwe.geojson
+district,Mjini Magharibi,Magharibi A,53-02,0,districts/mjini-magharibi/magharibi-a.geojson
+district,Mjini Magharibi,Magharibi B,53-03,0,districts/mjini-magharibi/magharibi-b.geojson
+district,Mjini Magharibi,Mjini,53-01,0,districts/mjini-magharibi/mjini.geojson
+district,Morogoro,Gairo,05-07,0,districts/morogoro/gairo.geojson
+district,Morogoro,Kilombero,05-03,0,districts/morogoro/kilombero.geojson
+district,Morogoro,Kilosa,05-01,1,districts/morogoro/kilosa.geojson
+district,Morogoro,Malinyi,05-05,0,districts/morogoro/malinyi.geojson
+district,Morogoro,Morogoro,05-02,757,districts/morogoro/morogoro.geojson
+district,Morogoro,Mvomero,05-06,549,districts/morogoro/mvomero.geojson
+district,Morogoro,Ulanga,05-04,0,districts/morogoro/ulanga.geojson
+district,Mtwara,Masasi,09-03,0,districts/mtwara/masasi.geojson
+district,Mtwara,Mtwara,09-01,0,districts/mtwara/mtwara.geojson
+district,Mtwara,Nanyumbu,09-05,0,districts/mtwara/nanyumbu.geojson
+district,Mtwara,Newala,09-02,0,districts/mtwara/newala.geojson
+district,Mtwara,Tandahimba,09-04,421,districts/mtwara/tandahimba.geojson
+district,Mwanza,Ilemela,19-06,8,districts/mwanza/ilemela.geojson
+district,Mwanza,Kwimba,19-04,1,districts/mwanza/kwimba.geojson
+district,Mwanza,Magu,19-02,656,districts/mwanza/magu.geojson
+district,Mwanza,Misungwi,19-07,0,districts/mwanza/misungwi.geojson
+district,Mwanza,Nyamagana,19-03,32,districts/mwanza/nyamagana.geojson
+district,Mwanza,Sengerema,19-05,348,districts/mwanza/sengerema.geojson
+district,Mwanza,Ukerewe,19-01,0,districts/mwanza/ukerewe.geojson
+district,Njombe,Ludewa,22-02,12,districts/njombe/ludewa.geojson
+district,Njombe,Makete,22-03,0,districts/njombe/makete.geojson
+district,Njombe,Njombe,22-01,844,districts/njombe/njombe.geojson
+district,Njombe,Wanging'ombe,22-04,1261,districts/njombe/wanging-ombe.geojson
+district,Pwani,Bagamoyo,06-01,0,districts/pwani/bagamoyo.geojson
+district,Pwani,Kibaha,06-02,2,districts/pwani/kibaha.geojson
+district,Pwani,Kibiti,06-07,0,districts/pwani/kibiti.geojson
+district,Pwani,Kisarawe,06-03,812,districts/pwani/kisarawe.geojson
+district,Pwani,Mafia,06-06,0,districts/pwani/mafia.geojson
+district,Pwani,Mkuranga,06-04,608,districts/pwani/mkuranga.geojson
+district,Pwani,Rufiji,06-05,0,districts/pwani/rufiji.geojson
+district,Rukwa,Kalambo,15-01,0,districts/rukwa/kalambo.geojson
+district,Rukwa,Nkasi,15-03,487,districts/rukwa/nkasi.geojson
+district,Rukwa,Sumbawanga,15-02,0,districts/rukwa/sumbawanga.geojson
+district,Ruvuma,Mbinga,10-03,0,districts/ruvuma/mbinga.geojson
+district,Ruvuma,Namtumbo,10-05,823,districts/ruvuma/namtumbo.geojson
+district,Ruvuma,Nyasa,10-04,0,districts/ruvuma/nyasa.geojson
+district,Ruvuma,Songea,10-02,0,districts/ruvuma/songea.geojson
+district,Ruvuma,Tunduru,10-01,0,districts/ruvuma/tunduru.geojson
+district,Shinyanga,Kahama,17-01,445,districts/shinyanga/kahama.geojson
+district,Shinyanga,Kishapu,17-02,0,districts/shinyanga/kishapu.geojson
+district,Shinyanga,Shinyanga,17-03,0,districts/shinyanga/shinyanga.geojson
+district,Simiyu,Bariadi,24-01,2,districts/simiyu/bariadi.geojson
+district,Simiyu,Busega,24-05,437,districts/simiyu/busega.geojson
+district,Simiyu,Itilima,24-02,0,districts/simiyu/itilima.geojson
+district,Simiyu,Maswa,24-04,550,districts/simiyu/maswa.geojson
+district,Simiyu,Meatu,24-03,3,districts/simiyu/meatu.geojson
+district,Singida,Ikungi,13-04,526,districts/singida/ikungi.geojson
+district,Singida,Iramba,13-01,309,districts/singida/iramba.geojson
+district,Singida,Manyoni,13-03,408,districts/singida/manyoni.geojson
+district,Singida,Mkalama,13-05,295,districts/singida/mkalama.geojson
+district,Singida,Singida,13-02,593,districts/singida/singida.geojson
+district,Songwe,Ileje,26-04,2,districts/songwe/ileje.geojson
+district,Songwe,Mbozi,26-03,625,districts/songwe/mbozi.geojson
+district,Songwe,Momba,26-01,174,districts/songwe/momba.geojson
+district,Songwe,Songwe,26-02,0,districts/songwe/songwe.geojson
+district,Tabora,Igunga,14-02,250,districts/tabora/igunga.geojson
+district,Tabora,Kaliua,14-07,364,districts/tabora/kaliua.geojson
+district,Tabora,Nzega,14-01,385,districts/tabora/nzega.geojson
+district,Tabora,Sikonge,14-05,161,districts/tabora/sikonge.geojson
+district,Tabora,Tabora,14-06,96,districts/tabora/tabora.geojson
+district,Tabora,Urambo,14-04,203,districts/tabora/urambo.geojson
+district,Tabora,Uyui,14-03,193,districts/tabora/uyui.geojson
+district,Tanga,Handeni,04-06,0,districts/tanga/handeni.geojson
+district,Tanga,Kilindi,04-07,1,districts/tanga/kilindi.geojson
+district,Tanga,Korogwe,04-02,0,districts/tanga/korogwe.geojson
+district,Tanga,Lushoto,04-01,0,districts/tanga/lushoto.geojson
+district,Tanga,Mkinga,04-08,0,districts/tanga/mkinga.geojson
+district,Tanga,Muheza,04-03,344,districts/tanga/muheza.geojson
+district,Tanga,Pangani,04-05,0,districts/tanga/pangani.geojson
+district,Tanga,Tanga,04-04,0,districts/tanga/tanga.geojson

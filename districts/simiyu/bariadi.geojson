@@ -1,0 +1,4 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","id":713665,"geometry":{"type":"Point","coordinates":[33.903610425,-2.383050625]},"properties":{"row_id":713665,"region":"Simiyu","district":"Bariadi","adm2_code":"24-01","water_source":"Protected Well","water_tech":"Hand Pump","status":"Non-Functional, dry season","reported_status":"No","report_date":"2008-10-19","source_id":10}},
+{"type":"Feature","id":713740,"geometry":{"type":"Point","coordinates":[33.639833951,-2.589912837]},"properties":{"row_id":713740,"region":"Simiyu","district":"Bariadi","adm2_code":"24-01","water_source":"Protected Well","water_tech":"Hand Pump - Nira","status":"Non-Functional","reported_status":"Yes","report_date":"2008-07-09","source_id":10}}
+]}

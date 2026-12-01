@@ -1,0 +1,3 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","id":718449,"geometry":{"type":"Point","coordinates":[35.109335201200004,-4.62966452445]},"properties":{"row_id":718449,"region":"Manyara","district":"Hanang","adm2_code":"21-02","water_source":"Borehole/Tubewell","water_tech":"Hand Pump - Mono","status":"Non-Functional","reported_status":"No","report_date":"2006-01-16","source_id":11}}
+]}

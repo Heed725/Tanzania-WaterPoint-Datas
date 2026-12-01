@@ -1,0 +1,5 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","id":716487,"geometry":{"type":"Point","coordinates":[34.11553013,-3.067681936]},"properties":{"row_id":716487,"region":"Simiyu","district":"Meatu","adm2_code":"24-03","water_source":"Protected Well","water_tech":"Hand Pump - Nira","status":"Non-Functional","reported_status":"Yes","report_date":"2008-04-01","source_id":10}},
+{"type":"Feature","id":716498,"geometry":{"type":"Point","coordinates":[34.141926108,-3.081775967]},"properties":{"row_id":716498,"region":"Simiyu","district":"Meatu","adm2_code":"24-03","water_source":"Protected Well","water_tech":"Hand Pump - Nira","status":"Non-Functional","reported_status":"Yes","report_date":"2008-04-01","source_id":10}},
+{"type":"Feature","id":716503,"geometry":{"type":"Point","coordinates":[34.136020748,-3.083230513]},"properties":{"row_id":716503,"region":"Simiyu","district":"Meatu","adm2_code":"24-03","water_source":"Protected Well","water_tech":"Hand Pump - SWN 80","status":"Non-Functional","reported_status":"Yes","report_date":"2008-04-01","source_id":10}}
+]}

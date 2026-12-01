@@ -1,0 +1,4 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","id":472039,"geometry":{"type":"Point","coordinates":[38.8209,-6.87159]},"properties":{"row_id":472039,"region":"Pwani","district":"Kibaha","adm2_code":"06-02","water_source":"Protected Well","water_tech":"Hand Pump - Nira","status":"Abandoned/Decommissioned","reported_status":"No","report_date":"2009-10-20","source_id":3}},
+{"type":"Feature","id":645735,"geometry":{"type":"Point","coordinates":[38.820896735,-6.871589943]},"properties":{"row_id":645735,"region":"Pwani","district":"Kibaha","adm2_code":"06-02","water_source":"Protected Well","water_tech":"Hand Pump - Nira","status":"Abandoned/Decommissioned","reported_status":"No","report_date":"2009-10-20","source_id":13}}
+]}

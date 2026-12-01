@@ -1,0 +1,4 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","id":471890,"geometry":{"type":"Point","coordinates":[39.0703,-7.03366]},"properties":{"row_id":471890,"region":"Dar es Salaam","district":"Ilala","adm2_code":"07-02","water_source":"Undefined Well","water_tech":"None Other","status":"Non-Functional, dry season","reported_status":"No","report_date":"2009-10-24","source_id":3}},
+{"type":"Feature","id":645594,"geometry":{"type":"Point","coordinates":[39.070340452,-7.033661408]},"properties":{"row_id":645594,"region":"Dar es Salaam","district":"Ilala","adm2_code":"07-02","water_source":"Undefined Well","water_tech":"None, Other","status":"Non-Functional, dry season","reported_status":"No","report_date":"2009-10-24","source_id":13}}
+]}

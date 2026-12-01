@@ -1,0 +1,5 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","id":707792,"geometry":{"type":"Point","coordinates":[37.466970344,-3.587192263]},"properties":{"row_id":707792,"region":"Kilimanjaro","district":"Moshi","adm2_code":"03-04","water_source":"Protected Spring","water_tech":"Public Tapstand","status":"Non-Functional, dry season","reported_status":"Yes","report_date":"2008-07-19","source_id":10}},
+{"type":"Feature","id":707793,"geometry":{"type":"Point","coordinates":[37.467346193,-3.587233066]},"properties":{"row_id":707793,"region":"Kilimanjaro","district":"Moshi","adm2_code":"03-04","water_source":"Protected Spring","water_tech":"Public Tapstand","status":"Non-Functional, dry season","reported_status":"Yes","report_date":"2008-07-19","source_id":10}},
+{"type":"Feature","id":708551,"geometry":{"type":"Point","coordinates":[37.550701274,-3.481419772]},"properties":{"row_id":708551,"region":"Kilimanjaro","district":"Moshi","adm2_code":"03-04","water_source":"Surface Water (River/Stream/Lake/Pond/Dam)","water_tech":"Hand Pump","status":"Non-Functional, dry season","reported_status":"No","report_date":"2008-06-07","source_id":10}}
+]}

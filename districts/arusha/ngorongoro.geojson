@@ -1,0 +1,4 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","id":631139,"geometry":{"type":"Point","coordinates":[35.683699084,-3.296432777]},"properties":{"row_id":631139,"region":"Arusha","district":"Ngorongoro","adm2_code":"02-05","water_source":"Protected Spring","water_tech":"Public Tapstand","status":"Functional","reported_status":"Yes","report_date":"2008-06-25","source_id":10}},
+{"type":"Feature","id":631468,"geometry":{"type":"Point","coordinates":[35.711126004,-3.285491972]},"properties":{"row_id":631468,"region":"Arusha","district":"Ngorongoro","adm2_code":"02-05","water_source":"Surface Water (River/Stream/Lake/Pond/Dam)","water_tech":"Public Tapstand","status":"Non-Functional","reported_status":"Yes","report_date":"2008-12-06","source_id":10}}
+]}

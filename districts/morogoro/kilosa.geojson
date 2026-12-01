@@ -1,0 +1,3 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","id":699930,"geometry":{"type":"Point","coordinates":[36.6448388603,-6.77375749389]},"properties":{"row_id":699930,"region":"Morogoro","district":"Kilosa","adm2_code":"05-01","water_source":"Protected Well","water_tech":"Hand Pump - SWN 80","status":"Functional","reported_status":"Yes","report_date":"2005-01-18","source_id":11}}
+]}
