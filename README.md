@@ -1,5 +1,7 @@
 # Tanzania Water Points
 
+[Open the interactive map](https://heed725.github.io/Tanzania-WaterPoint-Datas/) to browse areas, view their points, and download GeoJSON.
+
 Download WGS 84 point layers from the nationwide Water Point Data Exchange (WPdx-Basic) export. The index covers **all 150 ADM2 districts and 31 regions** in the [Tanzania boundary dataset](https://github.com/Heed725/Tanzania_Admin_Shapefiles/tree/9dd48fd70f399d49e4df12cf2c704901beed8db2), including **11 Zanzibar districts**.
 
 - [All 150 ADM2 district layers (ZIP)](https://raw.githubusercontent.com/Heed725/Tanzania-WaterPoint-Datas/main/tanzania-water-points-by-district.zip)

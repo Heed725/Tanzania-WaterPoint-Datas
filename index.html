@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore and download Tanzania water-point GeoJSON by region or ADM2 district.">
+  <title>Tanzania Water Points</title>
+  <link rel="stylesheet" href="assets/leaflet.css">
+  <link rel="stylesheet" href="assets/map.css">
+  <script defer src="assets/leaflet.js"></script>
+  <script defer src="assets/map.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Tanzania Water Points home"><span class="brand-mark" aria-hidden="true"></span>Tanzania Water Points</a>
+    <a class="quiet-link" href="https://github.com/Heed725/Tanzania-WaterPoint-Datas">View on GitHub ↗</a>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <h1 id="page-title">Explore water points</h1>
+        <p>Select a region or district on the map, or find it by name, to download its GeoJSON.</p>
+      </div>
+      <dl class="stats" aria-label="Dataset coverage">
+        <div><dt>Water-point records</dt><dd id="total-points">—</dd></div>
+        <div><dt>Regions</dt><dd id="total-regions">—</dd></div>
+        <div><dt>ADM2 districts</dt><dd id="total-districts">—</dd></div>
+      </dl>
+    </section>
+    <section class="workspace" aria-label="Interactive water-point map and downloads">
+      <aside class="sidebar" aria-labelledby="areas-heading">
+        <div class="sidebar-top">
+          <h2 id="areas-heading">Find an area</h2>
+          <div class="segmented" role="group" aria-label="Administrative level">
+            <button type="button" data-level="region" aria-pressed="false">Regions</button>
+            <button type="button" data-level="district" aria-pressed="true">ADM2 districts</button>
+          </div>
+          <label class="sr-only" for="area-search">Search by region or district</label>
+          <input type="search" id="area-search" placeholder="Search district or region…" autocomplete="off">
+          <p id="result-count" class="result-count" aria-live="polite">Loading area list…</p>
+        </div>
+        <section id="selection" class="selection" aria-labelledby="selection-name" hidden>
+          <div class="selection-header">
+            <div><p id="selection-meta"></p><h3 id="selection-name"></h3></div>
+            <button type="button" id="clear" class="close" aria-label="Clear selection">×</button>
+          </div>
+          <p id="selection-count" aria-live="polite"></p>
+          <div class="selection-actions">
+            <a id="download" class="primary" download>↓ Download GeoJSON</a>
+            <button type="button" class="secondary" id="show-points" aria-pressed="false">Show points</button>
+          </div>
+          <p id="point-message" aria-live="polite" hidden></p>
+        </section>
+        <ul id="area-list" class="area-list" aria-label="Matching areas"></ul>
+      </aside>
+      <div class="map-panel">
+        <div id="map" role="region" aria-label="Tanzania administrative map"></div>
+        <div class="map-tools">
+          <button type="button" id="reset-map" class="secondary" disabled>Reset map</button>
+        </div>
+        <div class="legend" aria-label="Map legend">
+          <strong>WPdx records per area</strong>
+          <div class="legend-items">
+            <span><i class="zero"></i>0</span><span><i class="low"></i>1–99</span>
+            <span><i class="mid"></i>100–499</span><span><i class="high"></i>500+</span>
+          </div>
+        </div>
+        <p id="map-message" class="map-message" role="status">Loading boundaries…</p>
+      </div>
+    </section>
+    <section class="bulk" aria-labelledby="bulk-title">
+      <div><h2 id="bulk-title">Bulk downloads</h2><p>ZIP archives contain individual GeoJSON layers in WGS 84.</p></div>
+      <div class="bulk-links">
+        <a class="secondary" href="tanzania-water-points-by-district.zip" download>↓ All districts · ZIP</a>
+        <a class="secondary" href="tanzania-water-points-by-region.zip" download>↓ All regions · ZIP</a>
+        <a class="secondary" href="download-index.csv" download>↓ Download index · CSV</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>Zero records means no water points were assigned from this WPdx export. The data includes historical observations.</p>
+    <div><a href="https://data.waterpointdata.org/dataset/Water-Point-Data-Exchange-WPdx-Basic-/jfkt-jmqa">WPdx source</a><a href="https://github.com/Heed725/Tanzania-WaterPoint-Datas#sources-and-processing">Data methods</a></div>
+  </footer>
+</body>
+</html>
