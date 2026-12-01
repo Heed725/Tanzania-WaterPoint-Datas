@@ -1,5 +1,10 @@
 # Tanzania Water Points
 
+[![Interactive map](https://img.shields.io/badge/Interactive_Map-Open-066B83?style=flat-square)](https://heed725.github.io/Tanzania-WaterPoint-Datas/)
+[![ADM2 districts](https://img.shields.io/badge/ADM2_Districts-150-1766A3?style=flat-square)](#adm2-districts)
+[![Regions](https://img.shields.io/badge/Regions-31-138457?style=flat-square)](#regions)
+[![Data source](https://img.shields.io/badge/Data_Source-WPdx--Basic-235A73?style=flat-square)](https://data.waterpointdata.org/dataset/Water-Point-Data-Exchange-WPdx-Basic-/jfkt-jmqa)
+
 [Open the interactive map](https://heed725.github.io/Tanzania-WaterPoint-Datas/) to browse areas, view their points, and download GeoJSON.
 
 Download WGS 84 point layers from the nationwide Water Point Data Exchange (WPdx-Basic) export. The index covers **all 150 ADM2 districts and 31 regions** in the [Tanzania boundary dataset](https://github.com/Heed725/Tanzania_Admin_Shapefiles/tree/9dd48fd70f399d49e4df12cf2c704901beed8db2), including **11 Zanzibar districts**.
@@ -13,6 +18,19 @@ Download WGS 84 point layers from the nationwide Water Point Data Exchange (WPdx
 The district layers contain 25,996 records in 74 districts. The other 76 districts, including all 11 in Zanzibar, have empty GeoJSON layers because this WPdx export supplied no records assignable to them. **Zero means no assigned WPdx records for that district.** The regional layers contain 26,088 records, including 92 points with a WPdx region but no confirmed district.
 
 To use the data in QGIS, extract either ZIP and drag the individual GeoJSON files into the map. Each regional and district file is also available below. Use a single grouping level when counting records.
+
+## Data credits
+
+<a href="https://www.waterpointdata.org/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/wpdx-logo-dark.png">
+    <img alt="Water Point Data Exchange (WPdx) logo" src="assets/wpdx-logo.png" width="200">
+  </picture>
+</a>
+
+Water-point data comes from the [Water Point Data Exchange (WPdx-Basic)](https://data.waterpointdata.org/dataset/Water-Point-Data-Exchange-WPdx-Basic-/jfkt-jmqa). Thank you to WPdx and the organizations that collected and shared the records. The [contributor and source index](data-sources.csv) credits each contributing organization and links to its dataset. See the [WPdx data submission policy](https://www.waterpointdata.org/data-submission-policy/) for reuse and attribution terms.
+
+Logo courtesy of [WPdx](https://www.waterpointdata.org/). Tanzania data filtering, district grouping, GeoJSON exports, and the interactive map are by [Heed725](https://github.com/Heed725).
 
 ## Regions
 
