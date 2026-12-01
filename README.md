@@ -357,6 +357,12 @@ To use the data in QGIS, extract either ZIP and drag the individual GeoJSON file
 | Pangani | 04-05 | 0 | [GeoJSON](https://raw.githubusercontent.com/Heed725/Tanzania-WaterPoint-Datas/main/districts/tanga/pangani.geojson) |
 | Tanga | 04-04 | 0 | [GeoJSON](https://raw.githubusercontent.com/Heed725/Tanzania-WaterPoint-Datas/main/districts/tanga/tanga.geojson) |
 
+## Water-point categories on the map
+
+Select a region or district and choose **Show points**. Filter by water source, technology, reported condition, or facility type. Source and technology filters include available detailed labels, such as borehole/tubewell and specific hand-pump models. Marker colors show the reported condition. Download the matching points with their source group, technology group, and facility classification added as GeoJSON attributes.
+
+Groups and facility labels come from WPdx-Basic. Where WPdx has no category, the map displays **Not categorized by WPdx** and the export leaves that category null. Detailed labels remain available where supplied. Facility categories and reported condition describe the source records and do not provide a current drinking-water quality assessment.
+
 ## Sources and processing
 
 - Queried the [WPdx-Basic dataset](https://data.waterpointdata.org/dataset/Water-Point-Data-Exchange-WPdx-Basic-/jfkt-jmqa) on 1 December 2026 using source country codes TZ and TZA, source country name Tanzania, or WPdx's cleaned country code TZA. The query returned 28,312 unique records and included every row ID in the original 1,000-row extract. Excluded 2,175 records whose source country identified another country. See the [WPdx data submission policy](https://www.waterpointdata.org/data-submission-policy/) for attribution and licensing terms.

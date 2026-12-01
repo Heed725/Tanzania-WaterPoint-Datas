@@ -98,3 +98,14 @@ footer div { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; padding
   .bulk, footer { align-items: flex-start; flex-direction: column; }
   .sidebar-top { padding-top: 15px; }
 }
+.point-tools { border-top: 1px solid #b8d5dc; margin-top: 10px; padding-top: 10px; }
+.point-filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+.point-filters label { font-size: 12px; font-weight: 700; min-width: 0; }
+.point-filters select { display: block; width: 100%; padding: 5px 3px; margin-top: 3px; border: 1px solid #afc4ce; border-radius: 5px; background: white; color: var(--ink); font: inherit; font-weight: 400; }
+#filtered-count { margin-top: 8px; }
+.point-legend { border-top: 1px solid #d7e2e8; padding-top: 8px; margin-top: 8px; }
+.point-legend .legend-items { flex-wrap: wrap; max-width: 320px; gap: 5px 12px; }
+.point-legend i { border-radius: 50%; }
+@media (max-width: 440px) {
+  .point-legend .legend-items { max-width: 245px; }
+}

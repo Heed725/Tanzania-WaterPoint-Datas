@@ -14,6 +14,27 @@ let boundaries;
 let nationalBounds;
 let pointsLayer;
 let pointRequest;
+let pointData = [];
+let matchingPoints = [];
+let categoriesRequest;
+const unknown = "Not categorized by WPdx";
+const conditionColors = new Map([
+  ["Functional", "#138457"],
+  ["Functional, needs repair", "#ad6800"],
+  ["Functional, not in use", "#1766a3"],
+  ["Non-Functional", "#c23c46"],
+  ["Non-Functional, dry season", "#ab547e"],
+  ["Abandoned/Decommissioned", "#5b4b79"],
+  ["Others", "#526776"]
+]);
+const fallbackColor = "#526776";
+
+const dimensions = [
+  { id: "filter-source", category: "water_source_category", detail: "water_source" },
+  { id: "filter-technology", category: "water_tech_category", detail: "water_tech" },
+  { id: "filter-status", category: "status" },
+  { id: "filter-facility", category: "facility_type" }
+];
 
 const titleFor = area => area.district || area.region;
 const labelFor = area => area.district ? `${area.district}, ${area.region}` : area.region;
@@ -83,6 +104,10 @@ function resetPointLayer() {
   pointRequest = null;
   pointsLayer?.remove();
   pointsLayer = null;
+  pointData = [];
+  matchingPoints = [];
+  element("point-tools").hidden = true;
+  element("point-legend").hidden = true;
   element("show-points").setAttribute("aria-pressed", "false");
   element("show-points").textContent = "Show points";
   element("point-message").hidden = true;
@@ -191,13 +216,127 @@ function pointPopup(feature) {
   const name = document.createElement("strong");
   name.textContent = properties.water_source || `Water point ${properties.row_id}`;
   container.append(name);
-  for (const value of [properties.status, properties.report_date, `WPdx row ${properties.row_id}`]) {
+  for (const [label, value] of [
+    ["Source group", properties.water_source_category],
+    ["Technology", properties.water_tech || properties.water_tech_category],
+    ["Facility type", properties.facility_type],
+    ["Reported condition", properties.status],
+    ["Reported on", properties.report_date],
+    ["WPdx row", properties.row_id]
+  ]) {
     if (!value) continue;
     const field = document.createElement("div");
-    field.textContent = value;
+    field.textContent = `${label}: ${value}`;
     container.append(field);
   }
   return container;
+}
+
+function pointCategories() {
+  categoriesRequest ??= fetchJSON("assets/point-categories.json").catch(error => {
+    categoriesRequest = null;
+    throw error;
+  });
+  return categoriesRequest;
+}
+
+function categoryValue(dictionary, key, rowId) {
+  const match = Object.hasOwn(dictionary.exceptions, rowId)
+    ? dictionary.exceptions[rowId] : dictionary.defaults[key ?? ""];
+  return typeof match === "string" && match ? match : null;
+}
+
+function categorize(feature, metadata) {
+  const p = feature.properties;
+  return { ...feature, properties: {
+    ...p,
+    water_source_category: categoryValue(metadata.source, p.water_source, p.row_id),
+    water_tech_category: categoryValue(metadata.technology, p.water_tech, p.row_id),
+    facility_type: categoryValue(metadata.facility, p.water_source, p.row_id)
+  }};
+}
+
+function prepareFilters() {
+  for (const { id, category, detail } of dimensions) {
+    const select = element(id);
+    const groups = new Map();
+    for (const { properties } of pointData) {
+      const group = properties[category] || unknown;
+      if (!groups.has(group)) groups.set(group, new Set());
+      const details = groups.get(group);
+      const value = detail && properties[detail];
+      if (value && value !== group) details.add(value);
+    }
+    const options = [new Option("All", "")];
+    for (const group of [...groups.keys()].sort((a, b) => a.localeCompare(b))) {
+      const details = groups.get(group);
+      options.push(new Option(group, JSON.stringify([group])));
+      for (const type of [...details].sort((a, b) => a.localeCompare(b))) {
+        options.push(new Option(`↳ ${type}`, JSON.stringify([group, type])));
+      }
+    }
+    select.replaceChildren(...options);
+  }
+}
+
+function activeFilters() {
+  return dimensions.flatMap(({ id, category, detail }) => {
+    const chosen = element(id).value;
+    if (!chosen) return [];
+    const [group, type] = JSON.parse(chosen);
+    return [{ category, detail, group, type }];
+  });
+}
+
+function updateConditionLegend(points) {
+  const counts = new Map();
+  for (const { properties } of points) {
+    const condition = properties.status || "Condition unrecorded";
+    counts.set(condition, (counts.get(condition) ?? 0) + 1);
+  }
+  const entries = [...counts].sort((a, b) => b[1] - a[1]);
+  element("condition-legend").replaceChildren(...entries.map(([status, count]) => {
+    const entry = document.createElement("span");
+    const swatch = document.createElement("i");
+    swatch.style.backgroundColor = conditionColors.get(status) || fallbackColor;
+    entry.append(swatch, `${status} (${numbers.format(count)})`);
+    return entry;
+  }));
+  element("point-legend").hidden = !entries.length;
+}
+
+function drawPoints() {
+  const filters = activeFilters();
+  matchingPoints = pointData.filter(({ properties }) => filters.every(({ category, detail, group, type }) =>
+    (properties[category] || unknown) === group && (!type || properties[detail] === type)
+  ));
+  pointsLayer?.remove();
+  pointsLayer = L.geoJSON({ type: "FeatureCollection", features: matchingPoints }, {
+    pointToLayer: (feature, coordinates) => L.circleMarker(coordinates, {
+      radius: 4.5, color: "#fff", weight: 1,
+      fillColor: conditionColors.get(feature.properties.status) || fallbackColor, fillOpacity: 0.94
+    }),
+    onEachFeature: (feature, layer) => layer.bindPopup(() => pointPopup(feature))
+  }).addTo(map);
+  element("filtered-count").textContent = `${numbers.format(matchingPoints.length)} of ${pointCount(pointData.length)} shown.`;
+  const download = element("download-filtered");
+  download.disabled = !matchingPoints.length;
+  download.textContent = filters.length ? "↓ Download filtered GeoJSON" : "↓ Download categorized GeoJSON";
+  element("clear-filters").disabled = !filters.length;
+  updateConditionLegend(matchingPoints);
+}
+
+function downloadFiltered() {
+  if (!selection || !matchingPoints.length) return;
+  const output = JSON.stringify({ type: "FeatureCollection", features: matchingPoints });
+  const url = URL.createObjectURL(new Blob([output], { type: "application/geo+json" }));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = selection.file.split("/").pop().replace(/\.geojson$/i, "-categorized.geojson");
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
 async function togglePoints() {
@@ -213,14 +352,15 @@ async function togglePoints() {
   status.textContent = "Loading water points…";
   status.hidden = false;
   try {
-    const data = await fetchJSON(selection.file, request.signal);
+    const [data, metadata] = await Promise.all([
+      fetchJSON(selection.file, request.signal),
+      pointCategories()
+    ]);
     if (pointRequest !== request) return;
-    pointsLayer = L.geoJSON(data, {
-      pointToLayer: (_, coordinates) => L.circleMarker(coordinates, {
-        radius: 4, color: "#fff", weight: 1, fillColor: "#142d46", fillOpacity: 0.9
-      }),
-      onEachFeature: (feature, layer) => layer.bindPopup(() => pointPopup(feature))
-    }).addTo(map);
+    pointData = data.features.map(feature => categorize(feature, metadata));
+    prepareFilters();
+    drawPoints();
+    element("point-tools").hidden = false;
     button.textContent = "Hide points";
     button.setAttribute("aria-pressed", "true");
     status.hidden = true;
@@ -257,6 +397,12 @@ async function initialize() {
     search.focus();
   });
   element("show-points").addEventListener("click", togglePoints);
+  for (const { id } of dimensions) element(id).addEventListener("change", drawPoints);
+  element("clear-filters").addEventListener("click", () => {
+    for (const { id } of dimensions) element(id).value = "";
+    drawPoints();
+  });
+  element("download-filtered").addEventListener("click", downloadFiltered);
   element("reset-map").addEventListener("click", resetView);
   if (typeof L === "undefined") {
     mapMessage.textContent = "The map could not load. Select an area from the list to download its data.";

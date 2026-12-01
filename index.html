@@ -19,7 +19,7 @@
     <section class="intro" aria-labelledby="page-title">
       <div>
         <h1 id="page-title">Explore water points</h1>
-        <p>Select a region or district on the map, or find it by name, to download its GeoJSON.</p>
+        <p>Select or search for a region or district. Choose Show points to explore their categories and download a filtered GeoJSON.</p>
       </div>
       <dl class="stats" aria-label="Dataset coverage">
         <div><dt>Water-point records</dt><dd id="total-points">—</dd></div>
@@ -50,6 +50,19 @@
             <button type="button" class="secondary" id="show-points" aria-pressed="false">Show points</button>
           </div>
           <p id="point-message" aria-live="polite" hidden></p>
+          <div id="point-tools" class="point-tools" hidden>
+            <div class="point-filters">
+              <label>Water source<select id="filter-source"></select></label>
+              <label>Technology<select id="filter-technology"></select></label>
+              <label>Reported condition<select id="filter-status"></select></label>
+              <label>Facility type<select id="filter-facility"></select></label>
+            </div>
+            <p id="filtered-count" aria-live="polite"></p>
+            <div class="selection-actions">
+              <button type="button" class="primary" id="download-filtered">↓ Download filtered GeoJSON</button>
+              <button type="button" class="secondary" id="clear-filters">Clear filters</button>
+            </div>
+          </div>
         </section>
         <ul id="area-list" class="area-list" aria-label="Matching areas"></ul>
       </aside>
@@ -63,6 +76,10 @@
           <div class="legend-items">
             <span><i class="zero"></i>0</span><span><i class="low"></i>1–99</span>
             <span><i class="mid"></i>100–499</span><span><i class="high"></i>500+</span>
+          </div>
+          <div id="point-legend" class="point-legend" hidden>
+            <strong>Point color · Reported condition</strong>
+            <div id="condition-legend" class="legend-items"></div>
           </div>
         </div>
         <p id="map-message" class="map-message" role="status">Loading boundaries…</p>
