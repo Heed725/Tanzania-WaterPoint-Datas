@@ -51,7 +51,7 @@ input[type=search] { width: 100%; padding: 10px 12px; background: #fff; color: v
 .selection-header { display: flex; align-items: center; justify-content: space-between; gap: 9px; }
 .selection h3 { font-size: 19px; margin-top: 3px; }
 .selection p { font-size: 13px; color: #335668; line-height: 1.4; }
-#selection-count, #point-message { margin-top: 8px; }
+#selection-count, #point-message, #download-message { margin-top: 8px; }
 .close { border: 0; color: var(--ink); background: transparent; font-size: 24px; line-height: 1; padding: 5px; }
 .selection-actions, .bulk-links { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px; }
 .primary, .secondary { display: inline-flex; align-items: center; justify-content: center; text-align: center; border-radius: 6px; border: 1px solid transparent; padding: 9px 11px; font-size: 13px; font-weight: 700; line-height: 1.2; text-decoration: none; }

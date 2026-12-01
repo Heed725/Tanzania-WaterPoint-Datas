@@ -7,7 +7,14 @@ const areaLayers = new Map();
 const modes = document.querySelectorAll("[data-level]");
 const search = element("area-search");
 const list = element("area-list");
-let level = "district";
+const areaNames = { region: "region", district: "district", council: "council" };
+const searchPlaceholders = {
+  region: "Search regions…",
+  district: "Search district or region…",
+  council: "Search council, district, or region…"
+};
+const requestedCouncil = new URLSearchParams(location.search).get("council");
+let level = "council";
 let selection = null;
 let map;
 let boundaries;
@@ -17,6 +24,7 @@ let pointRequest;
 let pointData = [];
 let matchingPoints = [];
 let categoriesRequest;
+let councilMembersRequest;
 const unknown = "Not categorized by WPdx";
 const conditionColors = new Map([
   ["Functional", "#138457"],
@@ -36,8 +44,10 @@ const dimensions = [
   { id: "filter-facility", category: "facility_type" }
 ];
 
-const titleFor = area => area.district || area.region;
-const labelFor = area => area.district ? `${area.district}, ${area.region}` : area.region;
+const titleFor = area => area.council || area.district || area.region;
+const labelFor = area => area.council
+  ? `${area.council}, ${area.district}, ${area.region}`
+  : area.district ? `${area.district}, ${area.region}` : area.region;
 const searchKey = text => text.toLowerCase().normalize("NFD").replace(/\p{Diacritic}/gu, "");
 const pointCount = points => `${numbers.format(points)} ${points === 1 ? "record" : "records"}`;
 
@@ -68,7 +78,7 @@ function renderList() {
   const query = searchKey(search.value.trim());
   const matches = datasets[level].features
     .map(feature => feature.properties)
-    .filter(area => searchKey(`${labelFor(area)} ${area.adm2_code}`).includes(query));
+    .filter(area => searchKey(`${labelFor(area)} ${area.adm2_code} ${area.council_code || ""} ${area.council_name || ""}`).includes(query));
   const result = document.createDocumentFragment();
   for (const area of matches) {
     const item = document.createElement("li");
@@ -82,7 +92,7 @@ function renderList() {
     label.append(name);
     if (area.district) {
       const region = document.createElement("small");
-      region.textContent = area.region;
+      region.textContent = area.council ? `${area.district} · ${area.region}` : area.region;
       label.append(region);
     }
     const count = document.createElement("span");
@@ -95,7 +105,7 @@ function renderList() {
   }
   list.replaceChildren(result);
   element("result-count").textContent = matches.length
-    ? `${matches.length} ${level === "region" ? (matches.length === 1 ? "region" : "regions") : (matches.length === 1 ? "district" : "districts")}`
+    ? `${matches.length} ${areaNames[level]}${matches.length === 1 ? "" : "s"}`
     : "No matching areas.";
 }
 
@@ -132,14 +142,16 @@ function selectArea(area) {
   }
   element("selection").hidden = false;
   element("selection-name").textContent = titleFor(area);
-  element("selection-meta").textContent = area.district
-    ? `${area.region} · ADM2 ${area.adm2_code}` : "Region";
+  element("selection-meta").textContent = area.council
+    ? `${area.district} · ${area.region} · ${area.council_code}`
+    : area.district ? `${area.region} · ADM2 ${area.adm2_code}` : "Region";
+  element("download-message").hidden = true;
   element("selection-count").textContent = area.points
     ? `${pointCount(area.points)} in the WPdx export.`
     : "No records assigned in the WPdx export.";
   const link = element("download");
-  link.href = area.file;
-  link.download = area.file.split("/").pop();
+  link.href = area.council ? "tanzania-water-points-by-council.zip" : area.file;
+  link.download = link.getAttribute("href").split("/").pop();
   element("show-points").hidden = !area.points || !map;
   const layer = areaLayers.get(area.file);
   if (layer) map.fitBounds(layer.getBounds(), { padding: [28, 35], maxZoom: 10, animate: false });
@@ -181,7 +193,7 @@ function showMode(next) {
   level = next;
   for (const mode of modes) mode.setAttribute("aria-pressed", String(mode.dataset.level === level));
   search.value = "";
-  search.placeholder = level === "region" ? "Search regions…" : "Search district or region…";
+  search.placeholder = searchPlaceholders[level];
   renderList();
   drawBoundaries();
 }
@@ -221,6 +233,7 @@ function pointPopup(feature) {
     ["Technology", properties.water_tech || properties.water_tech_category],
     ["Facility type", properties.facility_type],
     ["Reported condition", properties.status],
+    ["Council", properties.council],
     ["Reported on", properties.report_date],
     ["WPdx row", properties.row_id]
   ]) {
@@ -326,17 +339,59 @@ function drawPoints() {
   updateConditionLegend(matchingPoints);
 }
 
-function downloadFiltered() {
-  if (!selection || !matchingPoints.length) return;
-  const output = JSON.stringify({ type: "FeatureCollection", features: matchingPoints });
+function downloadFeatures(features, filename) {
+  const output = JSON.stringify({ type: "FeatureCollection", features });
   const url = URL.createObjectURL(new Blob([output], { type: "application/geo+json" }));
   const link = document.createElement("a");
   link.href = url;
-  link.download = selection.file.split("/").pop().replace(/\.geojson$/i, "-categorized.geojson");
+  link.download = filename;
   document.body.append(link);
   link.click();
   link.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function downloadFiltered() {
+  if (!selection || !matchingPoints.length) return;
+  downloadFeatures(matchingPoints, selection.file.split("/").pop().replace(/\.geojson$/i, "-categorized.geojson"));
+}
+
+async function fetchArea(area, signal) {
+  if (!area.council) return fetchJSON(area.file, signal);
+  if (!area.points) return { type: "FeatureCollection", features: [] };
+  councilMembersRequest ??= fetchJSON("assets/council-member-ids.json").catch(error => {
+    councilMembersRequest = null;
+    throw error;
+  });
+  const [district, allMembers] = await Promise.all([
+    fetchJSON(area.source_file, signal), councilMembersRequest
+  ]);
+  const members = new Set(allMembers[area.council_code]);
+  const features = district.features.filter(feature => members.has(feature.id)).map(feature => ({
+    ...feature,
+    properties: {
+      ...feature.properties, council: area.council, council_name: area.council_name,
+      council_code: area.council_code
+    }
+  }));
+  if (features.length !== area.points) throw new Error("Council records do not match the download index.");
+  return { type: "FeatureCollection", features };
+}
+
+async function downloadArea(event) {
+  const area = selection;
+  if (!area?.council) return;
+  event.preventDefault();
+  const status = element("download-message");
+  status.textContent = "Preparing council GeoJSON…";
+  status.hidden = false;
+  try {
+    const data = await fetchArea(area);
+    downloadFeatures(data.features, area.file.split("/").pop());
+    if (selection === area) status.hidden = true;
+  } catch (error) {
+    if (selection === area) status.textContent = "Council GeoJSON could not load. Use All councils ZIP below.";
+  }
 }
 
 async function togglePoints() {
@@ -353,7 +408,7 @@ async function togglePoints() {
   status.hidden = false;
   try {
     const [data, metadata] = await Promise.all([
-      fetchJSON(selection.file, request.signal),
+      fetchArea(selection, request.signal),
       pointCategories()
     ]);
     if (pointRequest !== request) return;
@@ -376,9 +431,10 @@ async function togglePoints() {
 async function initialize() {
   const mapMessage = element("map-message");
   try {
-    [datasets.region, datasets.district] = await Promise.all([
+    [datasets.region, datasets.district, datasets.council] = await Promise.all([
       fetchJSON("assets/region-boundaries.geojson"),
-      fetchJSON("assets/district-boundaries.geojson")
+      fetchJSON("assets/district-boundaries.geojson"),
+      fetchJSON("assets/council-boundaries.geojson")
     ]);
   } catch (error) {
     mapMessage.textContent = "Area data could not load. Use the bulk downloads below.";
@@ -389,6 +445,8 @@ async function initialize() {
   element("total-points").textContent = numbers.format(regions.reduce((sum, feature) => sum + feature.properties.points, 0));
   element("total-regions").textContent = numbers.format(regions.length);
   element("total-districts").textContent = numbers.format(datasets.district.features.length);
+  const council = datasets.council.features.find(f => f.properties.council_code === requestedCouncil);
+  element("total-councils").textContent = numbers.format(datasets.council.features.length);
   renderList();
   for (const mode of modes) mode.addEventListener("click", () => showMode(mode.dataset.level));
   search.addEventListener("input", renderList);
@@ -403,12 +461,15 @@ async function initialize() {
     drawPoints();
   });
   element("download-filtered").addEventListener("click", downloadFiltered);
+  element("download").addEventListener("click", downloadArea);
   element("reset-map").addEventListener("click", resetView);
   if (typeof L === "undefined") {
+    if (council) selectArea(council.properties);
     mapMessage.textContent = "The map could not load. Select an area from the list to download its data.";
     return;
   }
   setupMap();
+  if (council) selectArea(council.properties);
   mapMessage.hidden = true;
 }
 

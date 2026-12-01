@@ -2,13 +2,16 @@
 
 [![Interactive map](https://img.shields.io/badge/Interactive_Map-Open-066B83?style=flat-square)](https://heed725.github.io/Tanzania-WaterPoint-Datas/)
 [![ADM2 districts](https://img.shields.io/badge/ADM2_Districts-150-1766A3?style=flat-square)](#adm2-districts)
+[![District councils](https://img.shields.io/badge/District_Councils-195-066B83?style=flat-square)](#district-councils)
 [![Regions](https://img.shields.io/badge/Regions-31-138457?style=flat-square)](#regions)
 [![Data source](https://img.shields.io/badge/Data_Source-WPdx--Basic-235A73?style=flat-square)](https://data.waterpointdata.org/dataset/Water-Point-Data-Exchange-WPdx-Basic-/jfkt-jmqa)
 
 [Open the interactive map](https://heed725.github.io/Tanzania-WaterPoint-Datas/) to browse areas, view their points, and download GeoJSON.
 
-Download WGS 84 point layers from the nationwide Water Point Data Exchange (WPdx-Basic) export. The index covers **all 150 ADM2 districts and 31 regions** in the [Tanzania boundary dataset](https://github.com/Heed725/Tanzania_Admin_Shapefiles/tree/9dd48fd70f399d49e4df12cf2c704901beed8db2), including **11 Zanzibar districts**.
+Download WGS 84 point layers from the nationwide Water Point Data Exchange (WPdx-Basic) export. The index covers **all 150 ADM2 districts and 31 regions** in the [Tanzania boundary dataset](https://github.com/Heed725/Tanzania_Admin_Shapefiles/tree/9dd48fd70f399d49e4df12cf2c704901beed8db2), including **11 Zanzibar districts**. The map also provides the source layer’s **195 district council units** as a separate download level.
 
+- [All 195 council water-point layers (ZIP)](https://raw.githubusercontent.com/Heed725/Tanzania-WaterPoint-Datas/main/tanzania-water-points-by-council.zip)
+- [Council download index with map links (CSV)](https://raw.githubusercontent.com/Heed725/Tanzania-WaterPoint-Datas/main/council-download-index.csv)
 - [All 150 ADM2 district layers (ZIP)](https://raw.githubusercontent.com/Heed725/Tanzania-WaterPoint-Datas/main/tanzania-water-points-by-district.zip)
 - [All 31 regional layers (ZIP)](https://raw.githubusercontent.com/Heed725/Tanzania-WaterPoint-Datas/main/tanzania-water-points-by-region.zip)
 - [Download index (CSV)](https://raw.githubusercontent.com/Heed725/Tanzania-WaterPoint-Datas/main/download-index.csv)
@@ -18,6 +21,16 @@ Download WGS 84 point layers from the nationwide Water Point Data Exchange (WPdx
 The district layers contain 25,996 records in 74 districts. The other 76 districts, including all 11 in Zanzibar, have empty GeoJSON layers because this WPdx export supplied no records assignable to them. **Zero means no assigned WPdx records for that district.** The regional layers contain 26,088 records, including 92 points with a WPdx region but no confirmed district.
 
 To use the data in QGIS, extract either ZIP and drag the individual GeoJSON files into the map. Each regional and district file is also available below. Use a single grouping level when counting records.
+
+## District councils
+
+| Boundary layer | Administrative level | Source archive |
+| --- | --- | --- |
+| District Councils | Admin Level 2 | [District_Council.zip](https://github.com/Heed725/Tanzania_Admin_Shapefiles/releases/download/layer-downloads/District_Council.zip) |
+
+The **Councils** view on the [interactive map](https://heed725.github.io/Tanzania-WaterPoint-Datas/) uses the 195 individual units in the archive, including district, town, municipal, and city councils. The **Districts** view groups councils that share a district code into 150 districts. For example, Arumeru District includes Arusha District Council and Meru District Council.
+
+The 25,996 district-matched WPdx records each intersect one council. There are 89 councils with at least one WPdx record and 106 with empty layers. All 195 council layers are in the [council ZIP](https://raw.githubusercontent.com/Heed725/Tanzania-WaterPoint-Datas/main/tanzania-water-points-by-council.zip). Use the [council index](https://raw.githubusercontent.com/Heed725/Tanzania-WaterPoint-Datas/main/council-download-index.csv) to locate a file in the ZIP or open an individual council on the map.
 
 ## Data credits
 
@@ -377,7 +390,7 @@ Logo courtesy of [WPdx](https://www.waterpointdata.org/). Tanzania data filterin
 
 ## Water-point categories on the map
 
-Select a region or district and choose **Show points**. Filter by water source, technology, reported condition, or facility type. Source and technology filters include available detailed labels, such as borehole/tubewell and specific hand-pump models. Marker colors show the reported condition. Download the matching points with their source group, technology group, and facility classification added as GeoJSON attributes.
+Select a council, district, or region and choose **Show points**. Filter by water source, technology, reported condition, or facility type. Source and technology filters include available detailed labels, such as borehole/tubewell and specific hand-pump models. Marker colors show the reported condition. Download the matching points with their source group, technology group, and facility classification added as GeoJSON attributes.
 
 Groups and facility labels come from WPdx-Basic. Where WPdx has no category, the map displays **Not categorized by WPdx** and the export leaves that category null. Detailed labels remain available where supplied. Facility categories and reported condition describe the source records and do not provide a current drinking-water quality assessment.
 

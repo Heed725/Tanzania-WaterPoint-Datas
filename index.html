@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore and download Tanzania water-point GeoJSON by region or ADM2 district.">
+  <meta name="description" content="Explore and download Tanzania water-point GeoJSON by council, district, or region.">
   <title>Tanzania Water Points</title>
   <link rel="icon" href="favicon.ico" type="image/x-icon" sizes="16x16 32x32">
   <link rel="stylesheet" href="assets/leaflet.css">
@@ -20,12 +20,13 @@
     <section class="intro" aria-labelledby="page-title">
       <div>
         <h1 id="page-title">Explore water points</h1>
-        <p>Select or search for a region or district. Choose Show points to explore their categories and download a filtered GeoJSON.</p>
+        <p>Select or search for a council, district, or region. Choose Show points to explore their categories and download a filtered GeoJSON.</p>
       </div>
       <dl class="stats" aria-label="Dataset coverage">
         <div><dt>Water-point records</dt><dd id="total-points">—</dd></div>
         <div><dt>Regions</dt><dd id="total-regions">—</dd></div>
-        <div><dt>ADM2 districts</dt><dd id="total-districts">—</dd></div>
+        <div><dt>Districts</dt><dd id="total-districts">—</dd></div>
+        <div><dt>Councils</dt><dd id="total-councils">—</dd></div>
       </dl>
     </section>
     <section class="workspace" aria-label="Interactive water-point map and downloads">
@@ -34,10 +35,11 @@
           <h2 id="areas-heading">Find an area</h2>
           <div class="segmented" role="group" aria-label="Administrative level">
             <button type="button" data-level="region" aria-pressed="false">Regions</button>
-            <button type="button" data-level="district" aria-pressed="true">ADM2 districts</button>
+            <button type="button" data-level="district" aria-pressed="false">Districts</button>
+            <button type="button" data-level="council" aria-pressed="true">Councils</button>
           </div>
-          <label class="sr-only" for="area-search">Search by region or district</label>
-          <input type="search" id="area-search" placeholder="Search district or region…" autocomplete="off">
+          <label class="sr-only" for="area-search">Search by council, district, or region</label>
+          <input type="search" id="area-search" placeholder="Search council, district, or region…" autocomplete="off">
           <p id="result-count" class="result-count" aria-live="polite">Loading area list…</p>
         </div>
         <section id="selection" class="selection" aria-labelledby="selection-name" hidden>
@@ -50,6 +52,7 @@
             <a id="download" class="primary" download>↓ Download GeoJSON</a>
             <button type="button" class="secondary" id="show-points" aria-pressed="false">Show points</button>
           </div>
+          <p id="download-message" aria-live="polite" hidden></p>
           <p id="point-message" aria-live="polite" hidden></p>
           <div id="point-tools" class="point-tools" hidden>
             <div class="point-filters">
@@ -89,6 +92,8 @@
     <section class="bulk" aria-labelledby="bulk-title">
       <div><h2 id="bulk-title">Bulk downloads</h2><p>ZIP archives contain individual GeoJSON layers in WGS 84.</p></div>
       <div class="bulk-links">
+        <a class="secondary" href="tanzania-water-points-by-council.zip" download>↓ All councils · ZIP</a>
+        <a class="secondary" href="council-download-index.csv" download>↓ Council index · CSV</a>
         <a class="secondary" href="tanzania-water-points-by-district.zip" download>↓ All districts · ZIP</a>
         <a class="secondary" href="tanzania-water-points-by-region.zip" download>↓ All regions · ZIP</a>
         <a class="secondary" href="download-index.csv" download>↓ Download index · CSV</a>
@@ -97,7 +102,7 @@
   </main>
   <footer>
     <p>Zero records means no water points were assigned from this WPdx export. The data includes historical observations.</p>
-    <div><a href="https://data.waterpointdata.org/dataset/Water-Point-Data-Exchange-WPdx-Basic-/jfkt-jmqa">WPdx source</a><a href="https://github.com/Heed725/Tanzania-WaterPoint-Datas#sources-and-processing">Data methods</a></div>
+    <div><a href="https://data.waterpointdata.org/dataset/Water-Point-Data-Exchange-WPdx-Basic-/jfkt-jmqa">WPdx source</a><a href="https://github.com/Heed725/Tanzania_Admin_Shapefiles/releases/download/layer-downloads/District_Council.zip">Council boundaries · Shapefile</a><a href="https://github.com/Heed725/Tanzania-WaterPoint-Datas#sources-and-processing">Data methods</a></div>
   </footer>
 </body>
 </html>
